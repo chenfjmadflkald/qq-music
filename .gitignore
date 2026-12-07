@@ -1,0 +1,9 @@
+# 姓名：chenfu 学号：24001010609 时间：2026-12-07
+node_modules/
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db
+.uploads/
+.trae-html-share-packages/

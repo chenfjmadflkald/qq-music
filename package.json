@@ -1,0 +1,21 @@
+{
+  "_comment": "姓名：chenfu；学号：24001010609；时间：2026-12-07",
+  "name": "chenfu-qq-music",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "QQ 音乐移动端高还原三级项目",
+  "scripts": {
+    "init": "node backend/chenfu-init.js",
+    "start": "node backend/chenfu-server.js",
+    "dev": "node --watch backend/chenfu-server.js",
+    "check": "node --check backend/chenfu-server.js && node --check backend/chenfu-admin.js && node --check js/chenfu-api.js && node --check js/chenfu-admin.js"
+  },
+  "dependencies": {
+    "@fontsource/material-symbols-rounded": "^5.2.8",
+    "bcryptjs": "^3.0.3",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "mysql2": "^3.15.3"
+  }
+}
