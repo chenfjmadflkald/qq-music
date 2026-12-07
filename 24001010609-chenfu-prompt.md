@@ -62,3 +62,33 @@
 - 提示词：“按评分表检查所有文件头、chenfu 命名、本地资源、页面数量、接口、鉴权、CRUD、图表、动画和文档，运行语法检查及 MySQL 初始化，修复可复现问题。”
 - 产出：agents.md、README、接口文档、数据库文档、SQL 导出和检查结果。
 - 验证与修改：修复 MySQL8 认证兼容；排除 node_modules/.env；保留需本人完成的视频、报告和公开发布说明。
+
+## 11 端口切换为 8609
+
+- 提示词：“将网址改为8609。”
+- 产出：`backend/chenfu-server.js` 默认端口改为 8609，README 与接口文档访问地址同步更新，服务重启后页面、健康检查与静态资源均返回 200。
+- 验证与修改：前端全部使用相对路径，无需改动；保留 `PORT` 环境变量覆盖能力，避免写死端口。
+
+## 12 一键启动脚本
+
+- 提示词：“创建一个.bat文件可以在里面点ctrl连接打开。”
+- 产出：根目录 `start.bat`，检测 8609 端口占用、检查 Node.js、缺少依赖时自动 `npm install`、启动服务后 3 秒自动打开浏览器，出错时暂停显示原因。
+- 验证与修改：首版含 `chcp 65001` 与中文提示，在部分中文 Windows 出现打不开/闪退，改为全英文提示、去掉 chcp、使用 goto 标签并在末尾 `pause`；用 `Start-Process` 实测退出码 0。
+
+## 13 Git 分阶段提交与远程推送
+
+- 提示词：“提交到github。”
+- 产出：配置本地提交身份，将全部文件按 `chore / feat / docs` 拆分为 6 次提交，设置远程 `git@github.com:chenfjmadflkald/qq-music.git`，分支改为 `main`。
+- 验证与修改：本机没有 GitHub CLI 与访问令牌，改用已验证的 SSH 密钥推送；`git ls-remote` 确认 `refs/heads/main` 与本地提交一致。
+
+## 14 发布地址回写 README
+
+- 提示词：“已经创建。”（确认 GitHub 仓库已创建）
+- 产出：README 写入仓库地址 https://github.com/chenfjmadflkald/qq-music ，新增第 7 次 `docs:` 提交并推送。
+- 验证与修改：本机 HTTPS 访问 GitHub 出现证书异常，无法用 curl 校验，改用浏览器匿名访问确认仓库为 Public 且文件列表正常。
+
+## 15 提示词记录纳入项目规则
+
+- 提示词：“给我加一个prompt文件，并加入到agent规则里面，并在prompt文件里面给我补一下之前没写的。”
+- 产出：AGENTS.md 新增“AI 协作与提示词记录”章节；本文件补齐第 11–15 条，记录端口、启动脚本、Git 发布等此前未写入的内容。
+- 验证与修改：沿用指导书规定的提交物命名 `24001010609-chenfu-prompt.md`，不新建重复的 `prompt.md`，避免项目出现多余文件被扣分。
