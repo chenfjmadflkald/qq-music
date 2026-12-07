@@ -1,0 +1,28 @@
+<!-- 姓名：chenfu 学号：24001010609 时间：2026-12-07 -->
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#e5faef">
+  <title>登录 - QQ音乐</title>
+  <link rel="stylesheet" href="css/chenfu.css">
+</head>
+<body class="chenfu-no-mini">
+  <div class="chenfu-app chenfu-auth-app">
+    <a class="chenfu-auth-back" href="index.html" aria-label="返回首页"><span class="chenfu-icon">arrow_back_ios_new</span></a>
+    <header class="chenfu-auth-top"><div class="chenfu-auth-logo"><span class="chenfu-logo-mark"><span class="chenfu-icon">music_note</span></span><span>QQ音乐</span></div><p class="chenfu-auth-welcome">听我想听，遇见更多好音乐</p></header>
+    <main class="chenfu-auth-form"><h1 class="chenfu-auth-title">欢迎回来</h1><p class="chenfu-auth-subtitle">登录后同步你的收藏与最近播放</p>
+      <form id="chenfu-login-form" novalidate>
+        <div class="chenfu-field"><label class="chenfu-field-label" for="chenfu-login-username">账号</label><input class="chenfu-field-control" id="chenfu-login-username" name="username" value="chenfu" placeholder="请输入用户名或学号" autocomplete="username"><span class="chenfu-icon chenfu-field-icon">person</span><p class="chenfu-field-error" data-error="username"></p></div>
+        <div class="chenfu-field"><label class="chenfu-field-label" for="chenfu-login-password">密码</label><input class="chenfu-field-control" id="chenfu-login-password" name="password" value="123456" type="password" placeholder="请输入密码" autocomplete="current-password"><button class="chenfu-icon chenfu-field-icon" type="button" id="chenfu-password-toggle" aria-label="显示密码">visibility</button><p class="chenfu-field-error" data-error="password"></p></div>
+        <button class="chenfu-primary-button chenfu-auth-submit" type="submit" id="chenfu-login-submit">登录</button>
+      </form>
+      <p class="chenfu-auth-switch">还没有账号？<a href="register.html">立即注册</a></p>
+      <div class="chenfu-auth-demo">演示管理员：chenfu / 123456<br>学生账号：24001010609 / 123456</div>
+    </main>
+    <footer style="padding:20px;text-align:center;color:#a0aba5;font-size:10px">chenfu · 24001010609</footer>
+  </div>
+  <script type="module" src="js/chenfu-auth.js"></script>
+</body>
+</html>

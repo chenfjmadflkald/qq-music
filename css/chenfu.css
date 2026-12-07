@@ -1,0 +1,329 @@
+/* 姓名：chenfu 学号：24001010609 时间：2026-12-07 */
+@font-face{font-family:chenfu-icons;font-style:normal;font-weight:400;font-display:block;src:url('../fonts/chenfu-icons.woff2') format('woff2')}
+:root{--chenfu-green:#20c878;--chenfu-green-dark:#0da564;--chenfu-green-soft:#e9faf1;--chenfu-text:#18211d;--chenfu-muted:#87918c;--chenfu-line:#edf0ee;--chenfu-bg:#f6f7f8;--chenfu-white:#fff;--chenfu-shadow:0 10px 35px rgba(24,50,37,.08);--chenfu-radius:16px}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{margin:0;background:#e9eeeb;color:var(--chenfu-text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei",sans-serif;font-size:14px;line-height:1.5}
+button,input,textarea,select{font:inherit;color:inherit}
+button{border:0;background:none;cursor:pointer}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+ul{margin:0;padding:0;list-style:none}
+h1,h2,h3,p{margin:0}
+input{min-width:0}
+.chenfu-icon{font-family:chenfu-icons;font-weight:normal;font-style:normal;font-size:24px;line-height:1;letter-spacing:normal;text-transform:none;display:inline-block;white-space:nowrap;word-wrap:normal;direction:ltr;font-feature-settings:"liga";-webkit-font-smoothing:antialiased;vertical-align:middle}
+.chenfu-app{position:relative;width:100%;max-width:480px;min-height:100vh;margin:0 auto;background:var(--chenfu-white);overflow:hidden;box-shadow:0 0 40px rgba(27,56,42,.08)}
+.chenfu-main{min-height:calc(100vh - 64px);padding-bottom:152px}
+.chenfu-main-no-player{padding-bottom:92px}
+.chenfu-header{position:sticky;top:0;z-index:30;height:58px;padding:0 18px;display:flex;align-items:center;justify-content:space-between;background:rgba(255,255,255,.92);backdrop-filter:blur(18px);border-bottom:1px solid rgba(237,240,238,.7)}
+.chenfu-header-transparent{position:absolute;width:100%;background:transparent;border:0;color:#fff}
+.chenfu-header-title{font-size:18px;font-weight:700;letter-spacing:.5px}
+.chenfu-header-side{width:38px;height:38px;display:grid;place-items:center;border-radius:50%}
+.chenfu-header-side:active{background:rgba(0,0,0,.06)}
+.chenfu-logo{display:flex;align-items:center;gap:7px;font-size:20px;font-weight:800;letter-spacing:-.5px}
+.chenfu-logo-mark{width:31px;height:31px;display:grid;place-items:center;border-radius:10px;background:var(--chenfu-green);color:#fff;box-shadow:0 5px 12px rgba(32,200,120,.24)}
+.chenfu-logo-mark .chenfu-icon{font-size:22px}
+.chenfu-header-actions{display:flex;align-items:center;gap:8px}
+.chenfu-avatar-mini{width:31px;height:31px;border-radius:50%;object-fit:cover;background:var(--chenfu-green-soft)}
+.chenfu-search-entry{margin:4px 16px 16px;height:42px;display:flex;align-items:center;gap:8px;padding:0 15px;border-radius:22px;background:#f2f4f3;color:#8a938f;transition:box-shadow .25s,background .25s}
+.chenfu-search-entry:focus-within{background:#fff;box-shadow:0 0 0 2px rgba(32,200,120,.22)}
+.chenfu-search-entry .chenfu-icon{font-size:21px}
+.chenfu-search-entry a{width:100%;display:block}
+.chenfu-search-input{width:100%;border:0;outline:0;background:transparent;color:var(--chenfu-text)}
+.chenfu-search-input::placeholder{color:#9aa39e}
+.chenfu-section{padding:0 17px;margin-top:25px}
+.chenfu-section-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:14px}
+.chenfu-section-title{font-size:20px;line-height:1.25;font-weight:800;letter-spacing:-.4px}
+.chenfu-section-subtitle{margin-top:3px;color:var(--chenfu-muted);font-size:12px}
+.chenfu-section-more{display:flex;align-items:center;color:var(--chenfu-muted);font-size:12px}
+.chenfu-section-more .chenfu-icon{font-size:18px}
+.chenfu-quick-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;padding:0 15px;margin-top:17px}
+.chenfu-quick-item{display:flex;flex-direction:column;align-items:center;gap:8px;font-size:11px;color:#4c5751}
+.chenfu-quick-icon{width:46px;height:46px;display:grid;place-items:center;border-radius:16px;background:var(--chenfu-green-soft);color:var(--chenfu-green-dark);transition:transform .25s,background .25s}
+.chenfu-quick-item:active .chenfu-quick-icon{transform:scale(.9);background:#d4f6e4}
+.chenfu-quick-icon .chenfu-icon{font-size:25px}
+.chenfu-banner-wrap{position:relative;margin:0 16px;overflow:hidden;border-radius:18px;background:#dff5e9}
+.chenfu-banner-track{display:flex;transition:transform .48s cubic-bezier(.22,.75,.25,1)}
+.chenfu-banner{position:relative;flex:0 0 100%;height:166px;padding:23px 20px;overflow:hidden;color:#fff}
+.chenfu-banner:nth-child(2){background:linear-gradient(120deg,#655486,#b383ac)}
+.chenfu-banner:nth-child(3){background:linear-gradient(120deg,#2a526b,#4c94a1)}
+.chenfu-banner:nth-child(1){background:linear-gradient(120deg,#0d9e65,#51d797)}
+.chenfu-banner-tag{position:relative;z-index:2;display:inline-flex;align-items:center;gap:3px;padding:3px 8px;border-radius:5px;background:rgba(255,255,255,.2);font-size:10px}
+.chenfu-banner-title{position:relative;z-index:2;width:62%;margin-top:10px;font-size:22px;line-height:1.28;font-weight:800}
+.chenfu-banner-subtitle{position:relative;z-index:2;width:60%;margin-top:7px;font-size:11px;color:rgba(255,255,255,.8)}
+.chenfu-banner-cover{position:absolute;right:18px;top:25px;width:116px;height:116px;border-radius:12px;object-fit:cover;transform:rotate(6deg);box-shadow:0 12px 25px rgba(0,0,0,.22)}
+.chenfu-banner-cover::after{content:"";position:absolute;inset:0;background:red}
+.chenfu-banner-dots{position:absolute;z-index:5;bottom:10px;left:20px;display:flex;gap:5px}
+.chenfu-banner-dot{width:5px;height:5px;padding:0;border-radius:4px;background:rgba(255,255,255,.45);transition:width .3s,background .3s}
+.chenfu-banner-dot.chenfu-active{width:16px;background:#fff;animation:chenfu-pulse 1.8s infinite}
+.chenfu-tabs{display:flex;align-items:center;gap:25px;height:43px;overflow-x:auto;scrollbar-width:none}
+.chenfu-tabs::-webkit-scrollbar{display:none}
+.chenfu-tab{position:relative;flex:none;padding:9px 0;color:#7c8781;font-size:14px;white-space:nowrap;transition:color .2s}
+.chenfu-tab.chenfu-active{color:var(--chenfu-text);font-size:17px;font-weight:700}
+.chenfu-tab.chenfu-active::after{content:"";position:absolute;left:50%;bottom:2px;width:17px;height:3px;border-radius:3px;background:var(--chenfu-green);transform:translateX(-50%)}
+.chenfu-scroll-row{display:flex;gap:13px;margin:0 -17px;padding:2px 17px 8px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.chenfu-scroll-row::-webkit-scrollbar{display:none}
+.chenfu-scroll-row .chenfu-playlist-card{flex:0 0 138px;scroll-snap-align:start}
+.chenfu-playlist-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 13px}
+.chenfu-playlist-card{min-width:0;display:block;transition:transform .25s}
+.chenfu-playlist-card:active{transform:scale(.97)}
+.chenfu-cover-wrap{position:relative;width:100%;aspect-ratio:1;overflow:hidden;border-radius:13px;background:#e7ece9;box-shadow:0 5px 15px rgba(21,49,34,.07)}
+.chenfu-cover{width:100%;height:100%;object-fit:cover;transition:transform .45s}
+.chenfu-playlist-card:hover .chenfu-cover{transform:scale(1.045)}
+.chenfu-cover-plays{position:absolute;left:8px;top:7px;display:flex;align-items:center;gap:2px;padding:2px 6px;border-radius:10px;background:rgba(0,0,0,.28);color:#fff;font-size:10px;backdrop-filter:blur(5px)}
+.chenfu-cover-plays .chenfu-icon{font-size:13px}
+.chenfu-cover-play{position:absolute;right:8px;bottom:8px;width:31px;height:31px;display:grid;place-items:center;border-radius:50%;background:rgba(255,255,255,.9);color:var(--chenfu-green-dark);box-shadow:0 3px 10px rgba(0,0,0,.14)}
+.chenfu-cover-play .chenfu-icon{font-size:20px}
+.chenfu-card-title{display:-webkit-box;margin-top:8px;overflow:hidden;font-size:13px;font-weight:600;line-height:1.45;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.chenfu-card-subtitle{margin-top:3px;color:var(--chenfu-muted);font-size:11px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.chenfu-song-list{display:flex;flex-direction:column}
+.chenfu-song-row{position:relative;display:flex;align-items:center;gap:11px;min-height:70px;padding:9px 0;border-bottom:1px solid var(--chenfu-line)}
+.chenfu-song-row:last-child{border-bottom:0}
+.chenfu-song-index{width:22px;flex:none;text-align:center;color:#9ba49f;font-size:13px;font-variant-numeric:tabular-nums}
+.chenfu-song-index.chenfu-top{color:#ff795f;font-weight:700}
+.chenfu-song-cover{width:50px;height:50px;flex:none;border-radius:9px;object-fit:cover;background:#e9eeeb}
+.chenfu-song-info{flex:1;min-width:0}
+.chenfu-song-title{display:flex;align-items:center;gap:5px;overflow:hidden;font-size:15px;font-weight:600;white-space:nowrap;text-overflow:ellipsis}
+.chenfu-song-title-text{overflow:hidden;text-overflow:ellipsis}
+.chenfu-quality{flex:none;padding:0 3px;border:1px solid #e7b958;border-radius:3px;color:#c8972e;font-size:8px;line-height:13px}
+.chenfu-song-meta{margin-top:4px;color:var(--chenfu-muted);font-size:11px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.chenfu-song-action{width:31px;height:38px;flex:none;display:grid;place-items:center;color:#939d97}
+.chenfu-song-action .chenfu-icon{font-size:21px}
+.chenfu-song-play{width:36px;height:36px;flex:none;display:grid;place-items:center;color:var(--chenfu-green-dark);border-radius:50%;transition:background .2s,transform .2s}
+.chenfu-song-play:active{transform:scale(.85);background:var(--chenfu-green-soft)}
+.chenfu-song-playing{color:var(--chenfu-green-dark)}
+.chenfu-chip-row{display:flex;gap:8px;overflow-x:auto;padding:2px 0 8px;scrollbar-width:none}
+.chenfu-chip{flex:none;padding:7px 15px;border-radius:18px;background:#f2f5f3;color:#69736d;font-size:12px;transition:all .2s}
+.chenfu-chip.chenfu-active{background:var(--chenfu-green-soft);color:var(--chenfu-green-dark);font-weight:600}
+.chenfu-new-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:11px}
+.chenfu-new-card{min-width:0}
+.chenfu-new-card .chenfu-cover-wrap{border-radius:10px}
+.chenfu-new-card .chenfu-card-title{font-size:12px;white-space:nowrap;text-overflow:ellipsis;-webkit-line-clamp:1}
+.chenfu-new-card .chenfu-card-subtitle{font-size:10px}
+.chenfu-bottom-space{height:20px}
+.chenfu-bottom-nav{position:fixed;z-index:50;bottom:0;left:50%;width:100%;max-width:480px;height:68px;padding:6px 8px max(6px,env(safe-area-inset-bottom));display:grid;grid-template-columns:repeat(5,1fr);background:rgba(255,255,255,.96);border-top:1px solid #edf0ee;transform:translateX(-50%);backdrop-filter:blur(20px)}
+.chenfu-nav-item{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;color:#8b9490;font-size:10px}
+.chenfu-nav-item .chenfu-icon{font-size:25px}
+.chenfu-nav-item.chenfu-active{color:var(--chenfu-green-dark);font-weight:600}
+.chenfu-nav-ai .chenfu-icon{width:38px;height:29px;display:grid;place-items:center;border-radius:12px;background:var(--chenfu-green);color:#fff;font-size:23px;box-shadow:0 4px 10px rgba(32,200,120,.25)}
+.chenfu-mini-player{position:fixed;z-index:49;left:50%;bottom:69px;width:calc(100% - 20px);max-width:460px;height:62px;padding:7px 12px 7px 8px;display:flex;align-items:center;gap:10px;border:1px solid rgba(232,238,234,.8);border-radius:16px;background:rgba(255,255,255,.96);box-shadow:0 8px 25px rgba(24,50,37,.13);transform:translateX(-50%);backdrop-filter:blur(18px)}
+.chenfu-mini-player[hidden]{display:none}
+.chenfu-mini-cover{width:47px;height:47px;border-radius:50%;object-fit:cover;border:3px solid #26322d;animation:chenfu-spin 18s linear infinite;animation-play-state:paused}
+.chenfu-mini-player.chenfu-is-playing .chenfu-mini-cover{animation-play-state:running}
+.chenfu-mini-info{flex:1;min-width:0}
+.chenfu-mini-title{font-size:13px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.chenfu-mini-artist{margin-top:2px;color:var(--chenfu-muted);font-size:10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.chenfu-mini-button{width:34px;height:34px;display:grid;place-items:center;color:#25352d}
+.chenfu-mini-button .chenfu-icon{font-size:26px}
+.chenfu-toast{position:fixed;z-index:200;left:50%;bottom:150px;max-width:85%;padding:10px 17px;border-radius:22px;background:rgba(20,28,24,.87);color:#fff;font-size:12px;text-align:center;opacity:0;pointer-events:none;transform:translate(-50%,10px);transition:opacity .25s,transform .25s}
+.chenfu-toast.chenfu-show{opacity:1;transform:translate(-50%,0)}
+.chenfu-empty{padding:55px 20px;text-align:center;color:var(--chenfu-muted)}
+.chenfu-empty .chenfu-icon{display:block;margin-bottom:12px;color:#bdc7c1;font-size:48px}
+.chenfu-empty-title{color:#59655e;font-size:16px;font-weight:600}
+.chenfu-empty-text{margin:6px 0 18px;font-size:12px}
+.chenfu-loading{padding:35px;text-align:center;color:var(--chenfu-muted)}
+.chenfu-loading::after{content:"";display:block;width:24px;height:24px;margin:12px auto 0;border:2px solid #dce6e0;border-top-color:var(--chenfu-green);border-radius:50%;animation:chenfu-spin .8s linear infinite}
+.chenfu-primary-button{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:43px;padding:0 23px;border-radius:23px;background:var(--chenfu-green);color:#fff;font-weight:600;box-shadow:0 6px 16px rgba(32,200,120,.2);transition:transform .2s,background .2s}
+.chenfu-primary-button:active{transform:scale(.96);background:var(--chenfu-green-dark)}
+.chenfu-primary-button:disabled{opacity:.55;cursor:not-allowed}
+.chenfu-outline-button{display:inline-flex;align-items:center;justify-content:center;gap:5px;min-height:40px;padding:0 19px;border:1px solid #dce4df;border-radius:21px;background:#fff;color:#536159}
+.chenfu-pagination{display:flex;align-items:center;justify-content:center;gap:16px;margin:24px 0 5px}
+.chenfu-page-button{width:36px;height:36px;display:grid;place-items:center;border-radius:50%;background:#f1f4f2;color:#637068}
+.chenfu-page-button:disabled{opacity:.35}
+.chenfu-page-label{min-width:65px;text-align:center;color:var(--chenfu-muted);font-size:12px}
+/* 音乐馆与歌单详情 */
+.chenfu-list-hero{padding:19px 20px 20px;background:linear-gradient(180deg,#eafaf2 0,#fff 100%)}
+.chenfu-list-hero h1{font-size:25px;font-weight:800}
+.chenfu-list-hero p{margin-top:4px;color:#6c7b73;font-size:12px}
+.chenfu-rank-card{display:flex;align-items:center;gap:13px;margin:12px 17px;padding:15px;border-radius:16px;background:linear-gradient(120deg,#fff1e8,#fff9f3);box-shadow:0 6px 18px rgba(112,64,36,.05)}
+.chenfu-rank-icon{width:51px;height:51px;display:grid;place-items:center;border-radius:15px;background:#ff956c;color:#fff}
+.chenfu-rank-icon .chenfu-icon{font-size:30px}
+.chenfu-rank-info{flex:1}
+.chenfu-rank-title{font-size:16px;font-weight:700}
+.chenfu-rank-songs{margin-top:4px;color:#a18372;font-size:11px}
+.chenfu-detail-hero{position:relative;min-height:340px;padding:72px 20px 23px;color:#fff;overflow:hidden;background:#527465}
+.chenfu-detail-backdrop{position:absolute;inset:-20px;width:calc(100% + 40px);height:calc(100% + 40px);object-fit:cover;filter:blur(24px) brightness(.55);transform:scale(1.15)}
+.chenfu-detail-shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.12),rgba(10,25,17,.64))}
+.chenfu-detail-content{position:relative;z-index:2;display:flex;gap:18px;align-items:center}
+.chenfu-detail-cover{width:138px;height:138px;flex:none;border-radius:15px;object-fit:cover;box-shadow:0 12px 28px rgba(0,0,0,.28)}
+.chenfu-detail-info{min-width:0}
+.chenfu-detail-title{display:-webkit-box;overflow:hidden;font-size:21px;line-height:1.35;font-weight:800;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.chenfu-detail-subtitle{margin-top:9px;color:rgba(255,255,255,.75);font-size:12px}
+.chenfu-detail-count{margin-top:15px;font-size:11px;color:rgba(255,255,255,.68)}
+.chenfu-detail-actions{position:relative;z-index:2;display:flex;gap:10px;margin-top:23px}
+.chenfu-detail-play{flex:1;height:44px;display:flex;align-items:center;justify-content:center;gap:6px;border-radius:23px;background:var(--chenfu-green);color:#fff;font-weight:700}
+.chenfu-detail-tool{width:45px;height:44px;display:grid;place-items:center;border-radius:50%;background:rgba(255,255,255,.16);color:#fff}
+.chenfu-detail-description{position:relative;z-index:2;margin-top:18px;display:-webkit-box;overflow:hidden;color:rgba(255,255,255,.72);font-size:11px;line-height:1.7;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.chenfu-detail-list-head{display:flex;align-items:center;justify-content:space-between;padding:20px 17px 7px}
+.chenfu-detail-list-title{font-size:17px;font-weight:700}
+.chenfu-detail-list-count{color:var(--chenfu-muted);font-size:11px}
+/* 播放页 */
+.chenfu-player-app{min-height:100vh;background:linear-gradient(160deg,#183e35 0,#142b2a 45%,#0b1519 100%);color:#fff}
+.chenfu-player-app::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 27%,rgba(70,201,152,.2),transparent 43%);pointer-events:none}
+.chenfu-player-main{position:relative;z-index:2;min-height:100vh;padding:72px 25px 30px;display:flex;flex-direction:column}
+.chenfu-player-song{text-align:center}
+.chenfu-player-title{font-size:22px;font-weight:700}
+.chenfu-player-artist{margin-top:5px;color:rgba(255,255,255,.6);font-size:13px}
+.chenfu-disc-stage{position:relative;width:min(72vw,310px);height:min(72vw,310px);margin:35px auto 24px;display:grid;place-items:center}
+.chenfu-disc-stage::before,.chenfu-disc-stage::after{content:"";position:absolute;border:1px solid rgba(255,255,255,.07);border-radius:50%}
+.chenfu-disc-stage::before{inset:-13px}.chenfu-disc-stage::after{inset:-26px}
+.chenfu-disc{position:relative;width:100%;height:100%;padding:27px;border-radius:50%;background:repeating-radial-gradient(circle,#151b1c 0,#151b1c 3px,#202728 4px,#111718 6px);box-shadow:0 20px 50px rgba(0,0,0,.4);animation:chenfu-spin 24s linear infinite;animation-play-state:paused}
+.chenfu-disc.chenfu-is-playing{animation-play-state:running}
+.chenfu-disc-cover{width:100%;height:100%;border-radius:50%;object-fit:cover}
+.chenfu-disc-center{position:absolute;left:50%;top:50%;width:20px;height:20px;border:6px solid #c6cec9;border-radius:50%;background:#25322e;transform:translate(-50%,-50%)}
+.chenfu-player-lyrics{height:54px;overflow:hidden;text-align:center;color:rgba(255,255,255,.5);font-size:13px;line-height:27px;mask-image:linear-gradient(transparent,#000 35%,#000 65%,transparent)}
+.chenfu-lyric-line{height:27px;transition:transform .35s,color .35s}
+.chenfu-lyric-line.chenfu-active{color:#fff;font-size:15px}
+.chenfu-player-progress{display:flex;align-items:center;gap:10px;margin-top:20px;font-size:10px;color:rgba(255,255,255,.5);font-variant-numeric:tabular-nums}
+.chenfu-range{flex:1;height:3px;appearance:none;border-radius:3px;background:rgba(255,255,255,.2);outline:none}
+.chenfu-range::-webkit-slider-thumb{width:11px;height:11px;appearance:none;border-radius:50%;background:#fff;box-shadow:0 0 0 4px rgba(255,255,255,.1)}
+.chenfu-player-controls{display:flex;align-items:center;justify-content:space-between;margin:21px 8px 0}
+.chenfu-player-control{color:rgba(255,255,255,.8)}
+.chenfu-player-control .chenfu-icon{font-size:29px}
+.chenfu-player-main-button{width:64px;height:64px;display:grid;place-items:center;border-radius:50%;background:#fff;color:#17392e;box-shadow:0 8px 24px rgba(0,0,0,.24)}
+.chenfu-player-main-button .chenfu-icon{font-size:38px}
+.chenfu-player-tools{display:flex;justify-content:space-around;margin-top:28px;color:rgba(255,255,255,.64)}
+.chenfu-player-tool{display:flex;flex-direction:column;align-items:center;gap:5px;font-size:10px}
+.chenfu-player-tool .chenfu-icon{font-size:23px}
+.chenfu-player-tool.chenfu-active{color:#53dc9e}
+.chenfu-visualizer{position:absolute;z-index:1;left:0;bottom:0;width:100%;height:140px;opacity:.12;pointer-events:none}
+/* 搜索 */
+.chenfu-search-page-head{position:sticky;top:0;z-index:30;padding:12px 15px;display:flex;align-items:center;gap:10px;background:rgba(255,255,255,.95);backdrop-filter:blur(16px)}
+.chenfu-search-box{flex:1;height:40px;padding:0 13px;display:flex;align-items:center;gap:7px;border-radius:21px;background:#f0f3f1}
+.chenfu-search-box input{flex:1;border:0;outline:0;background:transparent}
+.chenfu-search-cancel{font-size:14px;color:#56635b}
+.chenfu-search-hot{display:flex;flex-wrap:wrap;gap:10px}
+.chenfu-hot-tag{padding:7px 13px;border-radius:17px;background:#f3f5f4;color:#58655d;font-size:12px}
+.chenfu-hot-tag:first-child{background:#fff0ec;color:#ee7656}
+.chenfu-history-head{display:flex;align-items:center;justify-content:space-between}
+.chenfu-history-list{display:flex;flex-wrap:wrap;gap:9px;margin-top:13px}
+.chenfu-history-tag{display:flex;align-items:center;gap:4px;padding:6px 11px;border-radius:16px;background:#f3f5f4;color:#6d7771;font-size:12px}
+.chenfu-history-tag .chenfu-icon{font-size:14px}
+.chenfu-search-summary{margin:18px 17px 4px;color:var(--chenfu-muted);font-size:12px}
+/* 登录注册 */
+.chenfu-auth-app{background:linear-gradient(180deg,#e5faef 0,#fff 43%)}
+.chenfu-auth-top{position:relative;height:245px;padding:76px 28px 30px;overflow:hidden}
+.chenfu-auth-top::before{content:"";position:absolute;width:330px;height:330px;right:-150px;top:-160px;border-radius:50%;background:rgba(32,200,120,.12)}
+.chenfu-auth-top::after{content:"";position:absolute;width:210px;height:210px;left:-110px;bottom:-150px;border-radius:50%;background:rgba(32,200,120,.09)}
+.chenfu-auth-logo{display:inline-flex;align-items:center;gap:10px;font-size:28px;font-weight:800}
+.chenfu-auth-logo .chenfu-logo-mark{width:45px;height:45px;border-radius:15px}
+.chenfu-auth-welcome{margin-top:20px;font-size:16px;color:#537064}
+.chenfu-auth-form{padding:0 27px}
+.chenfu-auth-title{font-size:25px;font-weight:800}
+.chenfu-auth-subtitle{margin:7px 0 26px;color:var(--chenfu-muted);font-size:12px}
+.chenfu-field{position:relative;margin-bottom:18px}
+.chenfu-field-label{display:block;margin-bottom:7px;color:#56655d;font-size:12px;font-weight:600}
+.chenfu-field-control{width:100%;height:48px;padding:0 44px 0 15px;border:1px solid #e0e7e3;border-radius:13px;outline:0;background:#fff;transition:border .2s,box-shadow .2s}
+.chenfu-field-control:focus{border-color:var(--chenfu-green);box-shadow:0 0 0 3px rgba(32,200,120,.1)}
+.chenfu-field-icon{position:absolute;right:13px;bottom:12px;color:#9ca7a1;font-size:22px}
+.chenfu-field-error{min-height:17px;margin-top:3px;color:#ed6b5f;font-size:10px}
+.chenfu-auth-submit{width:100%;height:49px;margin-top:5px;border-radius:25px;font-size:16px}
+.chenfu-auth-switch{margin-top:20px;text-align:center;color:#7c8881;font-size:12px}
+.chenfu-auth-switch a{color:var(--chenfu-green-dark);font-weight:600}
+.chenfu-auth-agreement{display:flex;align-items:flex-start;gap:7px;margin:18px 0;color:#929c96;font-size:10px;line-height:1.6}
+.chenfu-auth-agreement input{margin-top:3px;accent-color:var(--chenfu-green)}
+.chenfu-auth-demo{margin-top:26px;padding:12px;border-radius:12px;background:rgba(255,255,255,.7);color:#7d8b83;font-size:11px;text-align:center}
+.chenfu-auth-back{position:absolute;top:16px;left:15px;z-index:2;width:38px;height:38px;display:grid;place-items:center;color:#3c5d4e}
+/* 个人中心 */
+.chenfu-profile-hero{position:relative;padding:73px 20px 27px;background:linear-gradient(150deg,#c9f5df,#edf9f2 60%,#fff);overflow:hidden}
+.chenfu-profile-hero::after{content:"";position:absolute;width:190px;height:190px;right:-70px;top:25px;border-radius:50%;border:35px solid rgba(32,200,120,.07)}
+.chenfu-profile-user{position:relative;z-index:2;display:flex;align-items:center;gap:15px}
+.chenfu-profile-avatar{width:72px;height:72px;border:3px solid rgba(255,255,255,.8);border-radius:50%;object-fit:cover;box-shadow:0 7px 20px rgba(28,99,63,.12)}
+.chenfu-profile-name{font-size:22px;font-weight:800}
+.chenfu-profile-id{margin-top:4px;color:#71847a;font-size:11px}
+.chenfu-profile-badge{display:inline-block;margin-left:5px;padding:1px 5px;border-radius:4px;background:#fff;color:var(--chenfu-green-dark);font-size:9px;vertical-align:middle}
+.chenfu-profile-stats{position:relative;z-index:2;display:flex;margin-top:23px}
+.chenfu-profile-stat{min-width:70px;margin-right:20px}
+.chenfu-profile-stat strong{display:block;font-size:19px}.chenfu-profile-stat span{color:#73867b;font-size:10px}
+.chenfu-profile-vip{display:flex;align-items:center;justify-content:space-between;margin:-4px 17px 18px;padding:16px 17px;border-radius:15px;background:linear-gradient(110deg,#313832,#1d2420);color:#f4e6bd;box-shadow:0 8px 20px rgba(26,35,29,.15)}
+.chenfu-vip-title{font-size:15px;font-weight:700}.chenfu-vip-subtitle{margin-top:3px;color:#a9a892;font-size:10px}
+.chenfu-vip-button{padding:6px 12px;border-radius:14px;background:#f2dfaa;color:#4d4631;font-size:11px;font-weight:600}
+.chenfu-profile-shortcuts{display:grid;grid-template-columns:repeat(4,1fr);margin:0 17px;padding:16px 0;border-radius:15px;background:#f7f9f8}
+.chenfu-profile-shortcut{display:flex;flex-direction:column;align-items:center;gap:7px;font-size:11px;color:#55635b}
+.chenfu-profile-shortcut .chenfu-icon{color:#34483d;font-size:26px}
+.chenfu-menu{margin:0 17px 13px;padding:2px 14px;border:1px solid #f0f2f1;border-radius:15px;background:#fff}
+.chenfu-menu-item{display:flex;align-items:center;gap:12px;min-height:52px;border-bottom:1px solid var(--chenfu-line)}
+.chenfu-menu-item:last-child{border:0}
+.chenfu-menu-item>.chenfu-icon:first-child{color:#586d61;font-size:23px}
+.chenfu-menu-text{flex:1;font-size:14px}.chenfu-menu-note{color:#a0a9a4;font-size:10px}.chenfu-menu-arrow{color:#b1b9b4;font-size:20px!important}
+.chenfu-logout{width:calc(100% - 34px);height:43px;margin:17px;color:#e47567;border-radius:13px;background:#fff4f2}
+.chenfu-switch{position:relative;width:43px;height:24px;border-radius:14px;background:#dfe5e1;transition:background .25s}
+.chenfu-switch::after{content:"";position:absolute;left:3px;top:3px;width:18px;height:18px;border-radius:50%;background:#fff;box-shadow:0 2px 5px rgba(0,0,0,.14);transition:transform .25s}
+.chenfu-switch.chenfu-active{background:var(--chenfu-green)}.chenfu-switch.chenfu-active::after{transform:translateX(19px)}
+/* AI 助手 */
+.chenfu-ai-app{background:linear-gradient(180deg,#e8faf1 0,#f8fbf9 35%,#fff 70%)}
+.chenfu-ai-main{padding-bottom:90px}
+.chenfu-ai-hero{padding:28px 22px 20px;text-align:center}
+.chenfu-ai-orb{position:relative;width:73px;height:73px;margin:0 auto 15px;display:grid;place-items:center;border-radius:26px;background:linear-gradient(145deg,#47df9c,#0eb96d);color:#fff;box-shadow:0 13px 30px rgba(32,200,120,.25);animation:chenfu-float 3s ease-in-out infinite}
+.chenfu-ai-orb .chenfu-icon{font-size:38px}
+.chenfu-ai-title{font-size:23px;font-weight:800}.chenfu-ai-subtitle{margin-top:6px;color:#74867c;font-size:12px}
+.chenfu-chat{padding:0 16px}
+.chenfu-message{display:flex;gap:9px;margin-bottom:17px;animation:chenfu-fade-up .35s both}
+.chenfu-message.chenfu-user{flex-direction:row-reverse}
+.chenfu-message-avatar{width:32px;height:32px;flex:none;display:grid;place-items:center;border-radius:11px;background:var(--chenfu-green);color:#fff}
+.chenfu-message-avatar .chenfu-icon{font-size:20px}
+.chenfu-message.chenfu-user .chenfu-message-avatar{background:#dce8e1;color:#567064}
+.chenfu-message-content{max-width:82%}
+.chenfu-message-bubble{padding:12px 14px;border-radius:4px 16px 16px 16px;background:#fff;box-shadow:0 4px 16px rgba(28,68,45,.06);font-size:13px;line-height:1.75;white-space:pre-wrap}
+.chenfu-message.chenfu-user .chenfu-message-bubble{border-radius:16px 4px 16px 16px;background:var(--chenfu-green);color:#fff;box-shadow:none}
+.chenfu-ai-songs{margin-top:8px;padding:6px 11px;border-radius:14px;background:#fff;box-shadow:0 4px 16px rgba(28,68,45,.06)}
+.chenfu-ai-songs .chenfu-song-row{min-height:62px}.chenfu-ai-songs .chenfu-song-cover{width:42px;height:42px}
+.chenfu-prompt-chips{display:flex;gap:8px;padding:4px 16px 15px;overflow-x:auto;scrollbar-width:none}
+.chenfu-prompt-chip{flex:none;padding:8px 12px;border:1px solid #dcebe3;border-radius:17px;background:rgba(255,255,255,.8);color:#4f6a5b;font-size:11px}
+.chenfu-ai-input-wrap{position:fixed;z-index:40;bottom:69px;left:50%;width:100%;max-width:480px;padding:10px 14px;display:flex;gap:9px;background:rgba(255,255,255,.94);border-top:1px solid #edf2ee;transform:translateX(-50%);backdrop-filter:blur(16px)}
+.chenfu-ai-input{flex:1;height:42px;padding:0 14px;border:1px solid #e0e9e4;border-radius:21px;outline:0;background:#f5f8f6}
+.chenfu-ai-send{width:42px;height:42px;display:grid;place-items:center;border-radius:50%;background:var(--chenfu-green);color:#fff}
+.chenfu-typing{display:inline-flex;gap:4px;padding:5px 0}.chenfu-typing i{width:5px;height:5px;border-radius:50%;background:#7f9b8b;animation:chenfu-typing 1s infinite}.chenfu-typing i:nth-child(2){animation-delay:.15s}.chenfu-typing i:nth-child(3){animation-delay:.3s}
+/* 关于 */
+.chenfu-about-hero{padding:50px 25px 38px;text-align:center;background:linear-gradient(160deg,#ddf9eb,#fff)}
+.chenfu-about-hero .chenfu-logo{justify-content:center;font-size:27px}.chenfu-about-hero p{margin-top:13px;color:#72837a}
+.chenfu-about-content{padding:22px;color:#5e6c64;font-size:13px;line-height:2}
+.chenfu-about-content h2{margin:18px 0 7px;color:var(--chenfu-text);font-size:17px}
+.chenfu-student-card{margin:18px 17px;padding:20px;border-radius:16px;background:#f2faf6;border:1px solid #e0f2e8}
+.chenfu-student-card strong{color:var(--chenfu-green-dark)}
+/* 后台 */
+.chenfu-admin-body{background:#f3f6f4;min-width:1080px}
+.chenfu-admin-app{min-height:100vh;display:grid;grid-template-columns:224px 1fr}
+.chenfu-admin-sidebar{position:fixed;z-index:20;left:0;top:0;bottom:0;width:224px;padding:23px 15px;background:#17251f;color:#fff}
+.chenfu-admin-brand{padding:0 10px 25px;display:flex;align-items:center;gap:10px;font-size:19px;font-weight:700}
+.chenfu-admin-brand .chenfu-logo-mark{width:36px;height:36px}
+.chenfu-admin-brand small{display:block;color:#779488;font-size:9px;font-weight:400;letter-spacing:1px}
+.chenfu-admin-nav-title{padding:14px 12px 7px;color:#6e887c;font-size:10px;letter-spacing:1px}
+.chenfu-admin-nav-item{width:100%;height:45px;padding:0 13px;display:flex;align-items:center;gap:11px;border-radius:10px;color:#a9bcb2;text-align:left;transition:background .2s,color .2s}
+.chenfu-admin-nav-item .chenfu-icon{font-size:21px}.chenfu-admin-nav-item:hover{background:#22352c;color:#fff}.chenfu-admin-nav-item.chenfu-active{background:var(--chenfu-green);color:#fff;font-weight:600}
+.chenfu-admin-user{position:absolute;left:15px;right:15px;bottom:22px;padding:12px;display:flex;align-items:center;gap:9px;border-radius:12px;background:#21342a}
+.chenfu-admin-user img{width:34px;height:34px;border-radius:50%}.chenfu-admin-user-info{flex:1;min-width:0;font-size:12px}.chenfu-admin-user-info span{display:block;color:#7f998c;font-size:9px}.chenfu-admin-logout{color:#91a99c}
+.chenfu-admin-content{grid-column:2;min-width:0}
+.chenfu-admin-topbar{height:70px;padding:0 30px;display:flex;align-items:center;justify-content:space-between;background:#fff;border-bottom:1px solid #e8eeea}
+.chenfu-admin-breadcrumb{color:#89968f;font-size:12px}.chenfu-admin-breadcrumb strong{color:#2b3b32;font-size:16px}.chenfu-admin-view{font-size:12px;color:#66776e}
+.chenfu-admin-main{padding:27px 30px 40px}
+.chenfu-admin-page-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:23px}
+.chenfu-admin-page-title{font-size:24px;font-weight:800}.chenfu-admin-page-subtitle{margin-top:4px;color:#8b9991;font-size:12px}
+.chenfu-stat-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.chenfu-stat-card{position:relative;padding:20px;border-radius:15px;background:#fff;box-shadow:0 4px 18px rgba(27,53,38,.04);overflow:hidden}
+.chenfu-stat-card::after{content:"";position:absolute;right:-25px;top:-25px;width:80px;height:80px;border-radius:50%;background:var(--chenfu-green-soft)}
+.chenfu-stat-label{color:#86948c;font-size:12px}.chenfu-stat-value{margin-top:9px;font-size:28px;font-weight:800;letter-spacing:-1px}.chenfu-stat-trend{margin-top:8px;color:#6c8075;font-size:10px}.chenfu-stat-icon{position:absolute;z-index:2;right:18px;top:17px;color:var(--chenfu-green-dark);font-size:26px}
+.chenfu-dashboard-grid{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(280px,1fr);gap:18px;margin-top:20px}
+.chenfu-panel{padding:20px;border-radius:15px;background:#fff;box-shadow:0 4px 18px rgba(27,53,38,.04)}
+.chenfu-panel-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:17px}.chenfu-panel-title{font-size:15px;font-weight:700}.chenfu-panel-note{color:#95a199;font-size:10px}
+.chenfu-chart{width:100%;height:260px}
+.chenfu-popular-item{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid #f0f3f1}.chenfu-popular-item:last-child{border:0}.chenfu-popular-rank{width:20px;color:#98a59d;font-weight:700}.chenfu-popular-rank:nth-child(1){color:#ff7d61}.chenfu-popular-info{flex:1;min-width:0}.chenfu-popular-title{font-size:12px;font-weight:600}.chenfu-popular-artist{color:#96a299;font-size:10px}.chenfu-popular-plays{color:#6c7f74;font-size:10px}
+.chenfu-admin-toolbar{display:flex;align-items:center;gap:12px;margin-bottom:17px;padding:15px 18px;border-radius:14px;background:#fff}
+.chenfu-admin-search{width:280px;height:38px;padding:0 12px;display:flex;align-items:center;gap:7px;border:1px solid #e1e8e4;border-radius:9px;background:#f8faf9}.chenfu-admin-search input{flex:1;border:0;outline:0;background:transparent;font-size:12px}.chenfu-admin-search .chenfu-icon{color:#87968d;font-size:19px}
+.chenfu-admin-add{height:38px;min-height:38px;margin-left:auto;border-radius:9px;font-size:12px;box-shadow:none}
+.chenfu-table-wrap{overflow:hidden;border-radius:14px;background:#fff;box-shadow:0 4px 18px rgba(27,53,38,.04)}
+.chenfu-table{width:100%;border-collapse:collapse;table-layout:fixed}.chenfu-table th{height:45px;padding:0 15px;background:#f8faf9;color:#839189;font-size:11px;font-weight:500;text-align:left}.chenfu-table td{height:66px;padding:9px 15px;border-top:1px solid #eef2ef;color:#526158;font-size:12px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.chenfu-table tr:hover td{background:#fbfdfc}.chenfu-table-cover{width:39px;height:39px;margin-right:9px;display:inline-block;border-radius:7px;object-fit:cover;vertical-align:middle}.chenfu-table-title{color:#26372e;font-weight:600}.chenfu-table-sub{margin-top:2px;color:#99a49e;font-size:9px}.chenfu-table-actions{display:flex;gap:5px}.chenfu-table-action{width:30px;height:30px;display:grid;place-items:center;border-radius:7px;color:#6d8075}.chenfu-table-action:hover{background:var(--chenfu-green-soft);color:var(--chenfu-green-dark)}.chenfu-table-action.chenfu-danger:hover{background:#fff0ed;color:#e76c5b}.chenfu-table-action .chenfu-icon{font-size:18px}
+.chenfu-status{display:inline-flex;align-items:center;gap:4px;padding:3px 8px;border-radius:10px;background:#eaf9f1;color:#13a664;font-size:10px}.chenfu-status::before{content:"";width:5px;height:5px;border-radius:50%;background:currentColor}.chenfu-status.chenfu-off{background:#f1f2f1;color:#919a95}
+.chenfu-admin-empty{padding:55px!important;text-align:center;color:#94a198!important}
+.chenfu-modal{position:fixed;z-index:100;inset:0;padding:30px;display:grid;place-items:center;background:rgba(10,24,17,.45);backdrop-filter:blur(4px);opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s}
+.chenfu-modal.chenfu-open{opacity:1;visibility:visible}.chenfu-modal-card{width:min(680px,95vw);max-height:90vh;overflow:auto;border-radius:18px;background:#fff;box-shadow:0 25px 70px rgba(0,0,0,.2);transform:translateY(15px);transition:transform .25s}.chenfu-open .chenfu-modal-card{transform:translateY(0)}
+.chenfu-modal-head{padding:19px 22px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #edf1ee}.chenfu-modal-title{font-size:18px;font-weight:700}.chenfu-modal-close{color:#87958d}.chenfu-modal-body{padding:21px 22px;display:grid;grid-template-columns:1fr 1fr;gap:15px}.chenfu-modal-field{min-width:0}.chenfu-modal-field.chenfu-full{grid-column:1/-1}.chenfu-modal-label{display:block;margin-bottom:6px;color:#637269;font-size:11px}.chenfu-modal-control{width:100%;height:40px;padding:0 11px;border:1px solid #dfe7e2;border-radius:8px;outline:0;background:#fff;font-size:12px}.chenfu-modal-control:focus{border-color:var(--chenfu-green);box-shadow:0 0 0 3px rgba(32,200,120,.08)}textarea.chenfu-modal-control{height:77px;padding-top:9px;resize:vertical}.chenfu-modal-foot{padding:15px 22px;display:flex;justify-content:flex-end;gap:10px;border-top:1px solid #edf1ee}.chenfu-modal-foot .chenfu-primary-button,.chenfu-modal-foot .chenfu-outline-button{min-height:38px;border-radius:9px;font-size:12px;box-shadow:none}
+.chenfu-admin-login-note{margin:30px;color:#6b7b72}
+@keyframes chenfu-spin{to{transform:rotate(360deg)}}
+@keyframes chenfu-pulse{50%{opacity:.55;box-shadow:0 0 0 4px rgba(255,255,255,.13)}}
+@keyframes chenfu-fade-up{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+@keyframes chenfu-float{50%{transform:translateY(-7px) rotate(3deg)}}
+@keyframes chenfu-typing{0%,60%,100%{transform:translateY(0);opacity:.4}30%{transform:translateY(-4px);opacity:1}}
+@media(min-width:481px){.chenfu-app{margin-top:18px;margin-bottom:18px;min-height:calc(100vh - 36px);border-radius:22px}.chenfu-bottom-nav{bottom:18px;border-radius:0 0 22px 22px}.chenfu-mini-player{bottom:87px}.chenfu-ai-input-wrap{bottom:87px;border-radius:0 0 22px 22px}.chenfu-header{border-radius:22px 22px 0 0}.chenfu-player-app{margin:0;min-height:100vh;border-radius:0}.chenfu-player-app .chenfu-header{border-radius:0}}
+.chenfu-dark .chenfu-app:not(.chenfu-player-app){--chenfu-text:#e3eee8;--chenfu-muted:#8fa299;--chenfu-line:#29362f;background:#17211c;color:#e3eee8}.chenfu-dark .chenfu-header,.chenfu-dark .chenfu-bottom-nav,.chenfu-dark .chenfu-menu,.chenfu-dark .chenfu-mini-player{background:rgba(25,35,30,.96);border-color:#29362f}.chenfu-dark .chenfu-profile-hero{background:linear-gradient(150deg,#1c4935,#17211c 70%)}.chenfu-dark .chenfu-profile-shortcuts,.chenfu-dark .chenfu-menu-item,.chenfu-dark .chenfu-search-entry{background:#202d26}.chenfu-dark .chenfu-search-entry{color:#a7b7ae}.chenfu-dark .chenfu-chip,.chenfu-dark .chenfu-history-tag,.chenfu-dark .chenfu-hot-tag{background:#24332b;color:#b2c3b9}.chenfu-dark .chenfu-empty-title{color:#c0d0c6}.chenfu-dark .chenfu-vip-button{color:#4d4631}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}

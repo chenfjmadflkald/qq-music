@@ -1,0 +1,32 @@
+<!-- 姓名：chenfu 学号：24001010609 时间：2026-12-07 -->
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#142b2a">
+  <title>正在播放 - QQ音乐</title>
+  <link rel="stylesheet" href="css/chenfu.css">
+</head>
+<body class="chenfu-no-mini">
+  <div class="chenfu-app chenfu-player-app">
+    <header class="chenfu-header chenfu-header-transparent"><button class="chenfu-header-side" id="chenfu-player-back" aria-label="返回"><span class="chenfu-icon">keyboard_arrow_down</span></button><span class="chenfu-header-title" style="font-size:13px;font-weight:500">正在播放</span><button class="chenfu-header-side" id="chenfu-player-share" aria-label="分享"><span class="chenfu-icon">ios_share</span></button></header>
+    <main class="chenfu-player-main">
+      <canvas class="chenfu-visualizer" id="chenfu-visualizer" aria-hidden="true"></canvas>
+      <div class="chenfu-player-song"><h1 class="chenfu-player-title" id="chenfu-player-title">QQ音乐</h1><p class="chenfu-player-artist" id="chenfu-player-artist">听我想听</p></div>
+      <div class="chenfu-disc-stage"><div class="chenfu-disc" id="chenfu-disc"><img class="chenfu-disc-cover" id="chenfu-disc-cover" src="images/chenfu-cover-01.svg" alt="歌曲封面"><span class="chenfu-disc-center"></span></div></div>
+      <div class="chenfu-player-lyrics" id="chenfu-player-lyrics"><div class="chenfu-lyric-line chenfu-active">音乐，让世界更近</div><div class="chenfu-lyric-line">点击播放开始试听</div></div>
+      <div class="chenfu-player-progress"><span id="chenfu-current-time">00:00</span><input class="chenfu-range" id="chenfu-progress" type="range" min="0" max="1000" value="0" aria-label="播放进度"><span id="chenfu-total-time">00:00</span></div>
+      <div class="chenfu-player-controls">
+        <button class="chenfu-player-control" id="chenfu-play-mode" aria-label="循环播放"><span class="chenfu-icon">repeat</span></button>
+        <button class="chenfu-player-control" id="chenfu-previous" aria-label="上一首"><span class="chenfu-icon">skip_previous</span></button>
+        <button class="chenfu-player-main-button" id="chenfu-main-play" aria-label="播放"><span class="chenfu-icon">play_arrow</span></button>
+        <button class="chenfu-player-control" id="chenfu-next" aria-label="下一首"><span class="chenfu-icon">skip_next</span></button>
+        <button class="chenfu-player-control" id="chenfu-queue" aria-label="播放队列"><span class="chenfu-icon">queue_music</span></button>
+      </div>
+      <div class="chenfu-player-tools"><button class="chenfu-player-tool" id="chenfu-player-favorite"><span class="chenfu-icon">favorite</span><span>收藏</span></button><button class="chenfu-player-tool" id="chenfu-download"><span class="chenfu-icon">download</span><span>下载</span></button><button class="chenfu-player-tool" id="chenfu-song-info"><span class="chenfu-icon">info</span><span>歌曲信息</span></button><button class="chenfu-player-tool" id="chenfu-comment"><span class="chenfu-icon">chat_bubble</span><span>评论</span></button></div>
+    </main>
+  </div>
+  <script type="module" src="js/chenfu-player.js"></script>
+</body>
+</html>

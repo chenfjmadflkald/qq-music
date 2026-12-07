@@ -1,0 +1,29 @@
+<!-- 姓名：chenfu 学号：24001010609 时间：2026-12-07 -->
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#e5faef">
+  <title>注册 - QQ音乐</title>
+  <link rel="stylesheet" href="css/chenfu.css">
+</head>
+<body class="chenfu-no-mini">
+  <div class="chenfu-app chenfu-auth-app">
+    <a class="chenfu-auth-back" href="login.html" aria-label="返回登录"><span class="chenfu-icon">arrow_back_ios_new</span></a>
+    <header class="chenfu-auth-top" style="height:205px;padding-top:67px"><div class="chenfu-auth-logo"><span class="chenfu-logo-mark"><span class="chenfu-icon">music_note</span></span><span>QQ音乐</span></div><p class="chenfu-auth-welcome">创建账号，收藏你的每一首心动</p></header>
+    <main class="chenfu-auth-form"><h1 class="chenfu-auth-title">注册账号</h1><p class="chenfu-auth-subtitle">只需一步，开启你的音乐旅程</p>
+      <form id="chenfu-register-form" novalidate>
+        <div class="chenfu-field"><label class="chenfu-field-label" for="chenfu-register-nickname">昵称</label><input class="chenfu-field-control" id="chenfu-register-nickname" name="nickname" value="chenfu" placeholder="2–20 个字符" autocomplete="nickname"><span class="chenfu-icon chenfu-field-icon">badge</span><p class="chenfu-field-error" data-error="nickname"></p></div>
+        <div class="chenfu-field"><label class="chenfu-field-label" for="chenfu-register-username">账号</label><input class="chenfu-field-control" id="chenfu-register-username" name="username" placeholder="4–20 位字母、数字或下划线" autocomplete="username"><span class="chenfu-icon chenfu-field-icon">person</span><p class="chenfu-field-error" data-error="username"></p></div>
+        <div class="chenfu-field"><label class="chenfu-field-label" for="chenfu-register-password">密码</label><input class="chenfu-field-control" id="chenfu-register-password" name="password" type="password" placeholder="6–20 位，包含字母和数字" autocomplete="new-password"><span class="chenfu-icon chenfu-field-icon">lock</span><p class="chenfu-field-error" data-error="password"></p></div>
+        <div class="chenfu-field"><label class="chenfu-field-label" for="chenfu-register-confirm">确认密码</label><input class="chenfu-field-control" id="chenfu-register-confirm" name="confirm" type="password" placeholder="请再次输入密码" autocomplete="new-password"><span class="chenfu-icon chenfu-field-icon">lock</span><p class="chenfu-field-error" data-error="confirm"></p></div>
+        <label class="chenfu-auth-agreement"><input type="checkbox" id="chenfu-agreement" checked><span>我已阅读并同意《用户服务协议》和《隐私政策》，并了解收藏与播放记录仅用于本项目功能演示。</span></label>
+        <p class="chenfu-field-error" data-error="agreement"></p><button class="chenfu-primary-button chenfu-auth-submit" type="submit" id="chenfu-register-submit">注册并登录</button>
+      </form>
+      <p class="chenfu-auth-switch">已有账号？<a href="login.html">返回登录</a></p>
+    </main><footer style="padding:20px;text-align:center;color:#a0aba5;font-size:10px">chenfu · 24001010609</footer>
+  </div>
+  <script type="module" src="js/chenfu-auth.js"></script>
+</body>
+</html>

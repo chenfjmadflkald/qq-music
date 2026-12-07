@@ -1,0 +1,24 @@
+<!-- 姓名：chenfu 学号：24001010609 时间：2026-12-07 -->
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#527465">
+  <title>歌单详情 - QQ音乐</title>
+  <link rel="stylesheet" href="css/chenfu.css">
+</head>
+<body>
+  <div class="chenfu-app">
+    <header class="chenfu-header chenfu-header-transparent"><a class="chenfu-header-side" href="list.html?view=playlists" aria-label="返回"><span class="chenfu-icon">arrow_back_ios_new</span></a><span class="chenfu-header-title">歌单</span><button class="chenfu-header-side" id="chenfu-share" aria-label="分享"><span class="chenfu-icon">ios_share</span></button></header>
+    <main class="chenfu-main">
+      <section class="chenfu-detail-hero" id="chenfu-detail-hero"><div class="chenfu-loading">加载歌单详情</div></section>
+      <div class="chenfu-detail-list-head"><div><h2 class="chenfu-detail-list-title">歌曲列表</h2><span class="chenfu-detail-list-count" id="chenfu-song-count"></span></div><button class="chenfu-section-more" id="chenfu-batch-favorite"><span class="chenfu-icon">add</span>收藏</button></div>
+      <section class="chenfu-section" style="margin-top:0"><div class="chenfu-song-list" id="chenfu-detail-songs"></div></section>
+      <section class="chenfu-section"><div class="chenfu-section-head"><h2 class="chenfu-section-title">相关推荐</h2></div><div class="chenfu-scroll-row" id="chenfu-related-playlists"></div></section>
+    </main>
+    <div id="chenfu-bottom-nav"></div>
+  </div>
+  <script type="module" src="js/chenfu-detail.js"></script>
+</body>
+</html>

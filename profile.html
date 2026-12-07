@@ -1,0 +1,23 @@
+<!-- 姓名：chenfu 学号：24001010609 时间：2026-12-07 -->
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>我的 - QQ音乐</title>
+  <link rel="stylesheet" href="css/chenfu.css">
+</head>
+<body>
+  <div class="chenfu-app">
+    <section class="chenfu-profile-hero"><header class="chenfu-header chenfu-header-transparent" style="height:55px;color:#29473a"><span class="chenfu-header-title">我的</span><a class="chenfu-header-side" href="about.html"><span class="chenfu-icon">settings</span></a></header><div class="chenfu-profile-user"><img class="chenfu-profile-avatar" id="chenfu-profile-avatar" src="images/chenfu-avatar.svg" alt="用户头像"><div><h1 class="chenfu-profile-name" id="chenfu-profile-name">立即登录<span class="chenfu-profile-badge">LV.1</span></h1><p class="chenfu-profile-id" id="chenfu-profile-id">登录后同步你的音乐世界</p></div></div><div class="chenfu-profile-stats"><div class="chenfu-profile-stat"><strong id="chenfu-favorite-count">—</strong><span>喜欢</span></div><div class="chenfu-profile-stat"><strong id="chenfu-history-count">—</strong><span>最近播放</span></div><div class="chenfu-profile-stat"><strong>8</strong><span>我的歌单</span></div></div></section>
+    <main class="chenfu-main chenfu-main-no-player">
+      <section class="chenfu-profile-vip"><div><h2 class="chenfu-vip-title">QQ音乐 豪华绿钻</h2><p class="chenfu-vip-subtitle">畅享无损音质与专属会员曲库</p></div><button class="chenfu-vip-button" id="chenfu-vip-button">开通会员</button></section>
+      <nav class="chenfu-profile-shortcuts"><a class="chenfu-profile-shortcut" href="favorites.html"><span class="chenfu-icon">favorite</span><span>我喜欢</span></a><a class="chenfu-profile-shortcut" href="favorites.html?view=history"><span class="chenfu-icon">history</span><span>最近播放</span></a><a class="chenfu-profile-shortcut" href="list.html?view=playlists"><span class="chenfu-icon">queue_music</span><span>我的歌单</span></a><a class="chenfu-profile-shortcut" href="assets/chenfu-preview.mp3" download><span class="chenfu-icon">download</span><span>本地下载</span></a></nav>
+      <section class="chenfu-section"><div class="chenfu-section-head"><h2 class="chenfu-section-title" style="font-size:17px">我的音乐</h2><a class="chenfu-section-more" href="favorites.html">全部<span class="chenfu-icon">chevron_right</span></a></div><div class="chenfu-song-list" id="chenfu-profile-songs"><div class="chenfu-empty" style="padding:28px"><span class="chenfu-icon">headphones</span><p class="chenfu-empty-text">登录后，喜欢的歌曲会出现在这里</p><a class="chenfu-primary-button" href="login.html">立即登录</a></div></div></section>
+      <section class="chenfu-section"><div class="chenfu-menu"><a class="chenfu-menu-item" href="ai.html"><span class="chenfu-icon">auto_awesome</span><span class="chenfu-menu-text">AI 音乐助手</span><span class="chenfu-menu-note">懂你的音乐推荐</span><span class="chenfu-icon chenfu-menu-arrow">chevron_right</span></a><a class="chenfu-menu-item" href="admin.html" id="chenfu-admin-entry"><span class="chenfu-icon">admin_panel_settings</span><span class="chenfu-menu-text">内容管理后台</span><span class="chenfu-menu-note">管理员入口</span><span class="chenfu-icon chenfu-menu-arrow">chevron_right</span></a><button class="chenfu-menu-item" id="chenfu-dark-mode" style="width:100%"><span class="chenfu-icon">dark_mode</span><span class="chenfu-menu-text" style="text-align:left">夜间模式</span><span class="chenfu-switch" id="chenfu-theme-switch"></span></button><a class="chenfu-menu-item" href="about.html"><span class="chenfu-icon">info</span><span class="chenfu-menu-text">关于与帮助</span><span class="chenfu-icon chenfu-menu-arrow">chevron_right</span></a></div></section>
+      <button class="chenfu-logout" id="chenfu-logout" hidden>退出登录</button>
+    </main><div id="chenfu-bottom-nav"></div>
+  </div>
+  <script type="module" src="js/chenfu-profile.js"></script>
+</body>
+</html>

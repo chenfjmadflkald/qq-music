@@ -1,0 +1,25 @@
+<!-- 姓名：chenfu 学号：24001010609 时间：2026-12-07 -->
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>搜索 - QQ音乐</title>
+  <link rel="stylesheet" href="css/chenfu.css">
+</head>
+<body>
+  <div class="chenfu-app">
+    <main class="chenfu-main chenfu-main-no-player">
+      <header class="chenfu-search-page-head"><div class="chenfu-search-box"><span class="chenfu-icon">search</span><input id="chenfu-search-input" type="search" placeholder="搜索歌曲、歌手、歌单" maxlength="30" autocomplete="off" aria-label="搜索关键词"></div><button class="chenfu-search-cancel" id="chenfu-search-clear">取消</button></header>
+      <div id="chenfu-search-home">
+        <section class="chenfu-section"><div class="chenfu-history-head"><h2 class="chenfu-section-title" style="font-size:17px">搜索历史</h2><button class="chenfu-header-side" id="chenfu-clear-history" aria-label="清空历史"><span class="chenfu-icon">delete</span></button></div><div class="chenfu-history-list" id="chenfu-search-history"></div></section>
+        <section class="chenfu-section"><div class="chenfu-section-head"><div><h2 class="chenfu-section-title" style="font-size:17px">QQ音乐热搜榜</h2><p class="chenfu-section-subtitle">发现大家都在搜的声音</p></div><span class="chenfu-icon" style="color:#ff8061">local_fire_department</span></div><div class="chenfu-search-hot" id="chenfu-hot-search"><button class="chenfu-hot-tag">若月亮没来</button><button class="chenfu-hot-tag">周杰伦</button><button class="chenfu-hot-tag">告五人</button><button class="chenfu-hot-tag">起风了</button><button class="chenfu-hot-tag">邓紫棋</button><button class="chenfu-hot-tag">隆里电丝</button></div></section>
+        <section class="chenfu-section"><div class="chenfu-section-head"><h2 class="chenfu-section-title" style="font-size:17px">猜你想搜</h2></div><div class="chenfu-chip-row"><button class="chenfu-hot-tag">晴天</button><button class="chenfu-hot-tag">唯一</button><button class="chenfu-hot-tag">小城夏天</button><button class="chenfu-hot-tag">华语</button></div></section>
+      </div>
+      <div id="chenfu-search-results" hidden><p class="chenfu-search-summary" id="chenfu-search-summary"></p><section class="chenfu-section" style="margin-top:5px" id="chenfu-result-song-section"><div class="chenfu-section-head"><h2 class="chenfu-section-title" style="font-size:17px">歌曲</h2></div><div class="chenfu-song-list" id="chenfu-result-songs"></div></section><section class="chenfu-section" id="chenfu-result-playlist-section"><div class="chenfu-section-head"><h2 class="chenfu-section-title" style="font-size:17px">歌单</h2></div><div class="chenfu-playlist-grid" id="chenfu-result-playlists"></div></section></div>
+    </main>
+    <div id="chenfu-bottom-nav"></div>
+  </div>
+  <script type="module" src="js/chenfu-search.js"></script>
+</body>
+</html>

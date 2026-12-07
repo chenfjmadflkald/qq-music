@@ -1,0 +1,33 @@
+<!-- 姓名：chenfu 学号：24001010609 时间：2026-12-07 -->
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#eafaf2">
+  <title>音乐馆 - QQ音乐</title>
+  <link rel="stylesheet" href="css/chenfu.css">
+</head>
+<body>
+  <div class="chenfu-app">
+    <header class="chenfu-header"><span class="chenfu-header-title">音乐馆</span><div class="chenfu-header-actions"><a class="chenfu-header-side" href="search.html" aria-label="搜索"><span class="chenfu-icon">search</span></a><a class="chenfu-header-side" href="profile.html" aria-label="我的"><span class="chenfu-icon">person</span></a></div></header>
+    <main class="chenfu-main">
+      <div class="chenfu-list-hero"><h1>发现好音乐</h1><p>每一种心情，都有刚刚好的旋律</p></div>
+      <section class="chenfu-section" style="margin-top:0">
+        <div class="chenfu-tabs" id="chenfu-list-tabs"><button class="chenfu-tab chenfu-active" data-view="songs">热门榜单</button><button class="chenfu-tab" data-view="playlists">歌单广场</button></div>
+      </section>
+      <div id="chenfu-songs-view">
+        <button class="chenfu-rank-card" id="chenfu-rank-card"><span class="chenfu-rank-icon"><span class="chenfu-icon">leaderboard</span></span><span class="chenfu-rank-info"><span class="chenfu-rank-title">QQ音乐巅峰榜 · 热歌</span><span class="chenfu-rank-songs" id="chenfu-rank-songs">加载热门歌曲中…</span></span><span class="chenfu-icon">chevron_right</span></button>
+        <section class="chenfu-section" style="margin-top:16px"><div class="chenfu-chip-row" id="chenfu-genre-chips"><button class="chenfu-chip chenfu-active" data-genre="全部">全部</button><button class="chenfu-chip" data-genre="流行">流行</button><button class="chenfu-chip" data-genre="摇滚">摇滚</button><button class="chenfu-chip" data-genre="说唱">说唱</button><button class="chenfu-chip" data-genre="民谣">民谣</button><button class="chenfu-chip" data-genre="经典">经典</button><button class="chenfu-chip" data-genre="电子">电子</button></div></section>
+        <section class="chenfu-section" style="margin-top:8px"><div class="chenfu-section-head"><h2 class="chenfu-section-title" id="chenfu-song-list-title">热门歌曲</h2><button class="chenfu-section-more" id="chenfu-sort-button">按最新<span class="chenfu-icon">swap_vert</span></button></div><div class="chenfu-song-list" id="chenfu-song-list"><div class="chenfu-loading">加载歌曲</div></div><div class="chenfu-pagination" id="chenfu-song-pagination"></div></section>
+      </div>
+      <div id="chenfu-playlists-view" hidden>
+        <section class="chenfu-section" style="margin-top:10px"><div class="chenfu-chip-row" id="chenfu-category-chips"><button class="chenfu-chip chenfu-active" data-category="全部">全部</button><button class="chenfu-chip" data-category="推荐">推荐</button><button class="chenfu-chip" data-category="华语">华语</button><button class="chenfu-chip" data-category="流行">流行</button><button class="chenfu-chip" data-category="情绪">情绪</button><button class="chenfu-chip" data-category="学习">学习</button><button class="chenfu-chip" data-category="运动">运动</button></div></section>
+        <section class="chenfu-section" style="margin-top:12px"><div class="chenfu-playlist-grid" id="chenfu-playlist-list"><div class="chenfu-loading">加载歌单</div></div><div class="chenfu-pagination" id="chenfu-playlist-pagination"></div></section>
+      </div>
+    </main>
+    <div id="chenfu-bottom-nav"></div>
+  </div>
+  <script type="module" src="js/chenfu-list.js"></script>
+</body>
+</html>
