@@ -327,3 +327,69 @@ input{min-width:0}
 @media(min-width:481px){.chenfu-app{margin-top:18px;margin-bottom:18px;min-height:calc(100vh - 36px);border-radius:22px}.chenfu-bottom-nav{bottom:18px;border-radius:0 0 22px 22px}.chenfu-mini-player{bottom:87px}.chenfu-ai-input-wrap{bottom:87px;border-radius:0 0 22px 22px}.chenfu-header{border-radius:22px 22px 0 0}.chenfu-player-app{margin:0;min-height:100vh;border-radius:0}.chenfu-player-app .chenfu-header{border-radius:0}}
 .chenfu-dark .chenfu-app:not(.chenfu-player-app){--chenfu-text:#e3eee8;--chenfu-muted:#8fa299;--chenfu-line:#29362f;background:#17211c;color:#e3eee8}.chenfu-dark .chenfu-header,.chenfu-dark .chenfu-bottom-nav,.chenfu-dark .chenfu-menu,.chenfu-dark .chenfu-mini-player{background:rgba(25,35,30,.96);border-color:#29362f}.chenfu-dark .chenfu-profile-hero{background:linear-gradient(150deg,#1c4935,#17211c 70%)}.chenfu-dark .chenfu-profile-shortcuts,.chenfu-dark .chenfu-menu-item,.chenfu-dark .chenfu-search-entry{background:#202d26}.chenfu-dark .chenfu-search-entry{color:#a7b7ae}.chenfu-dark .chenfu-chip,.chenfu-dark .chenfu-history-tag,.chenfu-dark .chenfu-hot-tag{background:#24332b;color:#b2c3b9}.chenfu-dark .chenfu-empty-title{color:#c0d0c6}.chenfu-dark .chenfu-vip-button{color:#4d4631}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition-duration:.01ms!important}}
+/* 会员开通页 */
+.chenfu-vip-app{background:#f6f7f8;padding-bottom:40px}
+.chenfu-vip-top{position:sticky;top:0;z-index:30;display:flex;align-items:center;justify-content:space-between;height:50px;padding:0 16px;background:rgba(255,255,255,.94);backdrop-filter:blur(16px)}
+.chenfu-vip-back{width:34px;height:34px;display:grid;place-items:center;margin-left:-8px;border-radius:50%;color:#1d2622}
+.chenfu-vip-back:active{background:rgba(0,0,0,.06)}
+.chenfu-vip-back .chenfu-icon{font-size:20px}
+.chenfu-vip-center{display:flex;align-items:center;gap:2px;color:#7c8781;font-size:12px}
+.chenfu-vip-center .chenfu-icon{font-size:15px}
+.chenfu-vip-main{padding:0 16px}
+.chenfu-vip-user{padding:10px 0 16px}
+.chenfu-vip-user-line{display:flex;align-items:center;gap:6px}
+.chenfu-vip-user-name{font-size:20px;font-weight:800;letter-spacing:-.3px}
+.chenfu-vip-badge{padding:1px 6px;border-radius:6px;background:#e9f9ef;color:#0da564;font-size:10px;font-weight:700;border:1px solid #bcebd1}
+.chenfu-vip-v{width:16px;height:16px;display:grid;place-items:center;border-radius:4px;background:#2b2b2b;color:#f5d78a;font-size:10px;font-weight:700}
+.chenfu-vip-user-meta{margin-top:6px;color:#8a938f;font-size:11px}
+.chenfu-vip-meta-sep{margin:0 4px;color:#c4cbc7}
+.chenfu-vip-tabs{display:flex;gap:10px;margin:0 -16px;padding:0 16px 10px;overflow-x:auto;scrollbar-width:none}
+.chenfu-vip-tabs::-webkit-scrollbar{display:none}
+.chenfu-vip-tab{position:relative;flex:0 0 auto;min-width:92px;padding:9px 10px;border-radius:10px;background:#fff;text-align:left;transition:background .2s}
+.chenfu-vip-tab-mark{display:block;width:16px;height:16px;margin-bottom:6px;border-radius:5px;background:#dfe5e2}
+.chenfu-vip-tab-name{display:block;font-size:13px;font-weight:600;color:#5d6863}
+.chenfu-vip-tab-sub{display:block;margin-top:2px;font-size:10px;color:#9aa39e}
+.chenfu-vip-tab.chenfu-active{background:#e9faf1;box-shadow:inset 0 0 0 1px #9fe6c2}
+.chenfu-vip-tab.chenfu-active .chenfu-vip-tab-mark{background:linear-gradient(135deg,#35d98c,#0da564)}
+.chenfu-vip-tab.chenfu-active .chenfu-vip-tab-name{color:#0da564;font-weight:700}
+.chenfu-vip-tab.chenfu-active .chenfu-vip-tab-sub{color:#4bb283}
+.chenfu-vip-devices{margin:6px 0 10px;color:#8a938f;font-size:11px}
+.chenfu-vip-plans{display:flex;gap:10px;margin:0 -16px;padding:0 16px 4px;overflow-x:auto;scrollbar-width:none}
+.chenfu-vip-plans::-webkit-scrollbar{display:none}
+.chenfu-vip-plan{position:relative;flex:0 0 108px;min-height:126px;padding:22px 12px 12px;border-radius:12px;background:#fff;text-align:center;box-shadow:inset 0 0 0 1px #edf0ee;transition:box-shadow .2s,background .2s}
+.chenfu-vip-plan-tag{position:absolute;left:0;top:0;padding:3px 8px;border-radius:12px 0 12px 0;background:#1d2622;color:#fff;font-size:9px}
+.chenfu-vip-plan-price{display:block;font-size:26px;font-weight:800;letter-spacing:-1px;color:#1d2622}
+.chenfu-vip-plan-price small{font-size:14px;font-weight:700;margin-right:1px}
+.chenfu-vip-plan-original{display:block;margin-top:2px;color:#9aa39e;font-size:10px;text-decoration:line-through}
+.chenfu-vip-plan-desc{display:block;margin-top:12px;color:#4c5751;font-size:11px}
+.chenfu-vip-plan.chenfu-active{background:#e9faf1;box-shadow:inset 0 0 0 2px #20c878}
+.chenfu-vip-plan.chenfu-active .chenfu-vip-plan-price{color:#0da564}
+.chenfu-vip-banner{position:relative;display:flex;align-items:center;justify-content:space-between;margin-top:16px;padding:12px 14px;border-radius:12px;background:linear-gradient(100deg,#fdf3da,#f6dfae);overflow:hidden}
+.chenfu-vip-banner-text{position:relative;z-index:2}
+.chenfu-vip-banner-top{color:#8a7343;font-size:10px}
+.chenfu-vip-banner-title{margin-top:4px;color:#4d3d18;font-size:13px;font-weight:700}
+.chenfu-vip-banner-title b{color:#b6811f}
+.chenfu-vip-diamond{width:96px;height:80px;flex:none;margin:-10px -6px -10px 0;filter:drop-shadow(0 6px 10px rgba(120,86,20,.18))}
+.chenfu-vip-tip{margin:12px 2px 14px;color:#8a938f;font-size:11px}
+.chenfu-vip-submit{width:100%;height:46px;display:flex;align-items:center;justify-content:center;gap:8px;border-radius:23px;background:linear-gradient(120deg,#2fdc8c,#0fc46e);color:#fff;font-size:15px;font-weight:700;box-shadow:0 10px 22px rgba(20,190,110,.24);transition:transform .2s}
+.chenfu-vip-submit:active{transform:scale(.985)}
+.chenfu-vip-submit-old{font-size:11px;font-weight:400;color:rgba(255,255,255,.7)}
+.chenfu-vip-agreement{margin:10px 0 22px;text-align:center;color:#9aa39e;font-size:10px}
+.chenfu-vip-agreement a{color:#7c8781;text-decoration:underline}
+.chenfu-vip-more{padding-bottom:8px}
+.chenfu-vip-more-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}
+.chenfu-vip-more-head h2{font-size:16px;font-weight:800}
+.chenfu-vip-rule{display:flex;align-items:center;gap:2px;color:#9aa39e;font-size:11px}
+.chenfu-vip-rule .chenfu-icon{font-size:14px}
+.chenfu-vip-more-row{display:flex;gap:10px;margin:0 -16px;padding:0 16px 6px;overflow-x:auto;scrollbar-width:none}
+.chenfu-vip-more-row::-webkit-scrollbar{display:none}
+.chenfu-vip-more-card{flex:0 0 118px;padding:12px 10px;border-radius:12px;background:#fff;text-align:center;box-shadow:inset 0 0 0 1px #edf0ee}
+.chenfu-vip-more-mark{width:46px;height:46px;display:grid;place-items:center;margin:0 auto 8px;border-radius:14px;color:#fff}
+.chenfu-vip-more-mark .chenfu-icon{font-size:24px}
+.chenfu-tone-blue{background:linear-gradient(135deg,#7f9cf5,#3b5bdb)}
+.chenfu-tone-orange{background:linear-gradient(135deg,#ffc078,#f76707)}
+.chenfu-tone-red{background:linear-gradient(135deg,#ff8787,#e03131)}
+.chenfu-vip-more-title{font-size:12px;font-weight:700;color:#2b3631}
+.chenfu-vip-more-sub{margin-top:2px;color:#9aa39e;font-size:10px}
+.chenfu-vip-more-price{margin-top:8px;color:#0da564;font-size:14px;font-weight:800}
+.chenfu-vip-more-price del{margin-left:4px;color:#b3bbb7;font-size:10px;font-weight:400}

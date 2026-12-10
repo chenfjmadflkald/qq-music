@@ -25,7 +25,7 @@ for (const chenfuDirectory of ['css', 'js', 'images', 'fonts', 'assets']) {
 }
 
 // 页面分发：只允许白名单内的页面，避免读取任意文件
-const chenfuPages = new Set(['index', 'list', 'detail', 'player', 'search', 'login', 'register', 'profile', 'favorites', 'ai', 'about', 'admin']);
+const chenfuPages = new Set(['index', 'list', 'detail', 'player', 'search', 'login', 'register', 'profile', 'favorites', 'ai', 'about', 'admin', 'vip']);
 chenfuApp.get('/', (chenfuReq, chenfuRes) => chenfuRes.sendFile(path.join(chenfuRoot, 'index.html')));
 chenfuApp.get('/:page.html', (chenfuReq, chenfuRes, chenfuNext) => {
   if (!chenfuPages.has(chenfuReq.params.page)) return chenfuNext();

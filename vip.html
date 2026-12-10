@@ -1,0 +1,96 @@
+<!-- 姓名：chenfu 学号：24001010609 时间：2026-12-07 -->
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#f6f7f8">
+  <title>会员中心 - QQ音乐</title>
+  <link rel="stylesheet" href="css/chenfu.css">
+</head>
+<body>
+  <div class="chenfu-app chenfu-vip-app">
+    <header class="chenfu-vip-top">
+      <button class="chenfu-vip-back" id="chenfu-vip-back" aria-label="返回"><span class="chenfu-icon">arrow_back_ios_new</span></button>
+      <a class="chenfu-vip-center" href="profile.html">会员中心<span class="chenfu-icon">chevron_right</span></a>
+    </header>
+
+    <main class="chenfu-vip-main">
+      <section class="chenfu-vip-user">
+        <div class="chenfu-vip-user-line">
+          <h1 class="chenfu-vip-user-name" id="chenfu-vip-name">新一快快回来</h1>
+          <span class="chenfu-vip-badge">VIP6</span>
+          <span class="chenfu-vip-v">V</span>
+        </div>
+        <p class="chenfu-vip-user-meta">豪华绿钻：2027/01/13到期 <span class="chenfu-vip-meta-sep">|</span> 自动续费中</p>
+      </section>
+
+      <nav class="chenfu-vip-tabs" id="chenfu-vip-tabs" aria-label="会员类型">
+        <button class="chenfu-vip-tab chenfu-active" data-plan="green">
+          <span class="chenfu-vip-tab-mark"></span>
+          <span class="chenfu-vip-tab-name">豪华绿钻</span>
+          <span class="chenfu-vip-tab-sub">畅享千万曲库</span>
+        </button>
+        <button class="chenfu-vip-tab" data-plan="super">
+          <span class="chenfu-vip-tab-mark"></span>
+          <span class="chenfu-vip-tab-name">超级会员</span>
+          <span class="chenfu-vip-tab-sub">升级特惠</span>
+        </button>
+        <button class="chenfu-vip-tab" data-plan="family">
+          <span class="chenfu-vip-tab-mark"></span>
+          <span class="chenfu-vip-tab-name">家庭会员</span>
+          <span class="chenfu-vip-tab-sub">SVIP家庭套餐</span>
+        </button>
+        <button class="chenfu-vip-tab" data-plan="star">
+          <span class="chenfu-vip-tab-mark"></span>
+          <span class="chenfu-vip-tab-name">星悦会员</span>
+          <span class="chenfu-vip-tab-sub">演出乐权益</span>
+        </button>
+      </nav>
+
+      <p class="chenfu-vip-devices">适用手机、PC、Pad</p>
+
+      <section class="chenfu-vip-plans" id="chenfu-vip-plans" aria-label="套餐选择"></section>
+
+      <section class="chenfu-vip-banner">
+        <div class="chenfu-vip-banner-text">
+          <p class="chenfu-vip-banner-top">现有豪华绿钻时长</p>
+          <p class="chenfu-vip-banner-title">升级为<b>超级会员</b> 享50+项特权</p>
+        </div>
+        <svg class="chenfu-vip-diamond" viewBox="0 0 120 100" aria-hidden="true">
+          <defs>
+            <linearGradient id="chenfuDiamondA" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#63e6a5"></stop>
+              <stop offset="1" stop-color="#0da564"></stop>
+            </linearGradient>
+            <linearGradient id="chenfuDiamondB" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#ffe9a8"></stop>
+              <stop offset="1" stop-color="#f0bf55"></stop>
+            </linearGradient>
+          </defs>
+          <path d="M22 26 60 10l38 16 14 26-52 38L8 52z" fill="url(#chenfuDiamondB)" opacity=".95"></path>
+          <path d="M36 20 60 8l24 12 10 22-34 24-34-24z" fill="url(#chenfuDiamondA)"></path>
+          <path d="M60 8v58M36 20l24 12 24-12M26 42h68" fill="none" stroke="#ffffff" stroke-opacity=".55" stroke-width="2"></path>
+        </svg>
+      </section>
+
+      <p class="chenfu-vip-tip" id="chenfu-vip-tip">您的豪华绿钻时长可享5元/月升级为超级会员</p>
+
+      <button class="chenfu-vip-submit" id="chenfu-vip-submit">
+        <span id="chenfu-vip-submit-text">¥5 升级超级会员</span>
+        <del class="chenfu-vip-submit-old" id="chenfu-vip-submit-old">¥40</del>
+      </button>
+      <p class="chenfu-vip-agreement">开通会员代表接受《<a href="about.html">会员服务协议</a>》，本页为课程演示，不产生真实扣费</p>
+
+      <section class="chenfu-vip-more">
+        <div class="chenfu-vip-more-head">
+          <h2>更多会员推荐</h2>
+          <button class="chenfu-vip-rule" id="chenfu-vip-rule">活动规则<span class="chenfu-icon">info</span></button>
+        </div>
+        <div class="chenfu-vip-more-row" id="chenfu-vip-more"></div>
+      </section>
+    </main>
+  </div>
+  <script type="module" src="js/chenfu-vip.js"></script>
+</body>
+</html>

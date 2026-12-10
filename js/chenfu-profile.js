@@ -31,6 +31,6 @@ async function chenfuLoadProfile() {
 
 document.querySelector('#chenfu-logout').addEventListener('click', () => { chenfuClearAuth(); chenfuToast('已退出登录'); setTimeout(() => location.reload(), 400); });
 document.querySelector('#chenfu-dark-mode').addEventListener('click', () => { const chenfuDark = !document.body.classList.contains('chenfu-dark'); chenfuApplyTheme(chenfuDark); chenfuToast(chenfuDark ? '夜间模式已开启' : '已恢复日间模式'); });
-document.querySelector('#chenfu-vip-button').addEventListener('click', () => chenfuToast('本项目为课程演示，会员功能仅作界面展示'));
+document.querySelector('#chenfu-vip-button').addEventListener('click', () => { location.href = 'vip.html'; });
 chenfuApplyTheme(localStorage.getItem(CHENFU_THEME_KEY) === '1');
 chenfuLoadProfile();
