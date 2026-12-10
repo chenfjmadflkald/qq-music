@@ -9,7 +9,7 @@
     "init": "node backend/chenfu-init.js",
     "start": "node backend/chenfu-server.js",
     "dev": "node --watch backend/chenfu-server.js",
-    "check": "node --check backend/chenfu-server.js && node --check backend/chenfu-admin.js && node --check js/chenfu-api.js && node --check js/chenfu-admin.js"
+    "check": "node --check backend/chenfu-server.js && node --check backend/chenfu-routes.js && node --check backend/chenfu-service.js && node --check backend/chenfu-auth.js && node --check js/chenfu-api.js && node --check js/chenfu-admin.js"
   },
   "dependencies": {
     "@fontsource/material-symbols-rounded": "^5.2.8",

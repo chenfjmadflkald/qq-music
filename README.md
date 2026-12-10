@@ -79,7 +79,7 @@ $env:LLM_MODEL="qwen-plus"
 npm start
 ```
 
-密钥仅由 `backend/chenfu-server.js` 读取，不进入前端源码；请求使用兼容 OpenAI 的 `/chat/completions` 接口，模型不可用时返回热门歌曲降级推荐。
+密钥仅由 `backend/chenfu-service.js` 读取，不进入前端源码；请求使用兼容 OpenAI 的 `/chat/completions` 接口，模型不可用时返回热门歌曲降级推荐。
 
 ## 目录结构
 
@@ -92,9 +92,10 @@ npm start
 ├── images/chenfu-*.svg
 ├── fonts/chenfu-icons.woff2
 ├── assets/chenfu-preview.mp3
-├── backend/chenfu-server.js
-├── backend/chenfu-admin.js
-├── backend/chenfu-auth.js
+├── backend/chenfu-server.js        服务入口：启动、静态资源、页面分发、错误处理
+├── backend/chenfu-routes.js        全部 HTTP 接口（一行一个，方便答辩）
+├── backend/chenfu-service.js       业务逻辑、SQL 与数据校验
+├── backend/chenfu-auth.js          JWT 鉴权与统一响应
 ├── backend/chenfu-db.js
 ├── backend/chenfu-init.js
 ├── backend/chenfu-schema.sql

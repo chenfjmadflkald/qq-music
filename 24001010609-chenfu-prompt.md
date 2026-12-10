@@ -99,3 +99,9 @@
 - 产出：新增 `js/chenfu-demo-data.js`（从本地 MySQL 导出 16 首歌曲、8 个歌单、3 个用户及收藏、播放历史）与 `js/chenfu-demo.js`（静态接口层）；`js/chenfu-api.js` 在 `github.io` 域名或带 `?chenfu-demo=1` 时自动切换到演示数据；同时把迷你播放器封面和音频兜底路径改为相对路径，适配 Pages 子目录。
 - 验证与修改：用 Node 桩环境逐一调用 `/api/home`、`/api/songs`、`/api/playlists`、`/api/search`、`/api/auth/*`、`/api/favorites`、`/api/history`、`/api/ai/recommend`、`/api/admin/*` 的增删改查，并验证未登录 401、普通用户 403 均通过；本地 Express + MySQL 真实接口逻辑完全未改动。
 - 说明：GitHub Pages 只能托管静态文件，无法运行 Node 与 MySQL，因此在线版只用于展示界面与交互，登录、收藏、后台数据保存在浏览器 localStorage 中。
+
+## 17 接口与业务逻辑分层
+
+- 提示词：“将接口放在一起就只有接口，其余的逻辑放在别的里面整洁点，方便我答辩。”
+- 产出：新增 `backend/chenfu-routes.js`，按分组集中全部 24 个接口，一行一个路由映射；新增 `backend/chenfu-service.js`，承载 SQL、参数校验、分页与后台实体白名单；`chenfu-server.js` 精简为启动、静态资源、页面分发与统一错误处理；删除重复的 `backend/chenfu-admin.js`，并同步更新 `package.json` 的 check 脚本与 README 目录结构。
+- 验证与修改：重构后跑通全接口回归：健康检查、首页、歌曲、歌单、搜索、注册登录、当前用户、收藏增删、播放记录、AI 推荐、后台统计与三实体 CRUD，以及 401/403/404 与页面 200，状态码和返回消息与重构前一致。
