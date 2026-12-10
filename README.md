@@ -6,6 +6,7 @@
 - 课程：《高级网页设计I》三级项目
 - 还原路线：参考 QQ 音乐移动端的绿色品牌、推荐卡片、歌单、排行榜、底部导航、迷你播放器与旋转唱片界面，以原生 HTML/CSS 重新实现，不使用带文字截图代替页面。
 - 发布状态：已托管至 GitHub 仓库 https://github.com/chenfjmadflkald/qq-music ，可直接 `git clone` 获取源码。
+- 在线预览：https://chenfjmadflkald.github.io/qq-music/ （GitHub Pages 静态演示，数据由本地 MySQL 导出，登录、收藏与后台为前端模拟；完整功能请在本地运行 `npm start`）。
 
 ## 技术架构
 

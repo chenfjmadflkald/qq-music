@@ -45,7 +45,28 @@ export function chenfuClearAuth() {
   localStorage.removeItem(CHENFU_USER_KEY);
 }
 
+const CHENFU_DEMO_MODE = /(^|\.)github\.io$/i.test(location.hostname) || new URLSearchParams(location.search).has('chenfu-demo');
+let chenfuDemoModule = null;
+
+async function chenfuLoadDemo() {
+  if (!chenfuDemoModule) chenfuDemoModule = await import('./chenfu-demo.js');
+  chenfuDemoModule.chenfuMountDemoNotice();
+  return chenfuDemoModule;
+}
+
 export async function chenfuApi(chenfuPath, chenfuOptions = {}) {
+  if (CHENFU_DEMO_MODE) {
+    const chenfuDemo = await chenfuLoadDemo();
+    try {
+      return await chenfuDemo.chenfuDemoRequest(chenfuPath, chenfuOptions);
+    } catch (chenfuError) {
+      if (chenfuError.code === 401) {
+        chenfuClearAuth();
+        document.dispatchEvent(new CustomEvent('chenfu:unauthorized'));
+      }
+      throw chenfuError;
+    }
+  }
   const chenfuHeaders = { ...(chenfuOptions.headers || {}) };
   const chenfuToken = chenfuGetToken();
   if (chenfuToken) chenfuHeaders.Authorization = `Bearer ${chenfuToken}`;
@@ -145,7 +166,7 @@ export function chenfuPlaySong(chenfuSong, chenfuAutoplay = true, chenfuQueue = 
   chenfuPlayerState.song = chenfuSong;
   localStorage.setItem(CHENFU_SONG_KEY, JSON.stringify(chenfuSong));
   if (chenfuChanged || !chenfuAudio.src) {
-    chenfuAudio.src = chenfuSong.audio_url || '/assets/chenfu-preview.mp3';
+    chenfuAudio.src = chenfuSong.audio_url || 'assets/chenfu-preview.mp3';
     chenfuAudio.currentTime = 0;
   }
   if (chenfuAutoplay) {
@@ -226,7 +247,7 @@ export function chenfuMountChrome(chenfuActive = '') {
     chenfuMini.id = 'chenfu-mini-player';
     chenfuMini.className = 'chenfu-mini-player';
     chenfuMini.hidden = true;
-    chenfuMini.innerHTML = `<a class="chenfu-mini-info-link" href="player.html"><img class="chenfu-mini-cover" src="/images/chenfu-cover-01.svg" alt="当前歌曲"></a><a class="chenfu-mini-info" href="player.html"><div class="chenfu-mini-title"></div><p class="chenfu-mini-artist"></p></a><button class="chenfu-mini-button" data-chenfu-toggle aria-label="播放或暂停">${chenfuIcon('play_arrow')}</button><button class="chenfu-mini-button" data-chenfu-next aria-label="下一首">${chenfuIcon('skip_next')}</button>`;
+    chenfuMini.innerHTML = `<a class="chenfu-mini-info-link" href="player.html"><img class="chenfu-mini-cover" src="images/chenfu-cover-01.svg" alt="当前歌曲"></a><a class="chenfu-mini-info" href="player.html"><div class="chenfu-mini-title"></div><p class="chenfu-mini-artist"></p></a><button class="chenfu-mini-button" data-chenfu-toggle aria-label="播放或暂停">${chenfuIcon('play_arrow')}</button><button class="chenfu-mini-button" data-chenfu-next aria-label="下一首">${chenfuIcon('skip_next')}</button>`;
     document.body.appendChild(chenfuMini);
     chenfuMini.querySelector('.chenfu-mini-info-link').addEventListener('click', (chenfuEvent) => {
       if (chenfuPlayerState.song) chenfuEvent.currentTarget.href = `player.html?id=${chenfuPlayerState.song.id}`;
@@ -236,7 +257,7 @@ export function chenfuMountChrome(chenfuActive = '') {
     });
   }
   chenfuPlayerState.song = chenfuReadCurrentSong();
-  if (chenfuPlayerState.song && !chenfuAudio.src) chenfuAudio.src = chenfuPlayerState.song.audio_url || '/assets/chenfu-preview.mp3';
+  if (chenfuPlayerState.song && !chenfuAudio.src) chenfuAudio.src = chenfuPlayerState.song.audio_url || 'assets/chenfu-preview.mp3';
   chenfuRenderMiniPlayer();
 }
 

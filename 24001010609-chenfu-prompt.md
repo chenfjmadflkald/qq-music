@@ -92,3 +92,10 @@
 - 提示词：“给我加一个prompt文件，并加入到agent规则里面，并在prompt文件里面给我补一下之前没写的。”
 - 产出：AGENTS.md 新增“AI 协作与提示词记录”章节；本文件补齐第 11–15 条，记录端口、启动脚本、Git 发布等此前未写入的内容。
 - 验证与修改：沿用指导书规定的提交物命名 `24001010609-chenfu-prompt.md`，不新建重复的 `prompt.md`，避免项目出现多余文件被扣分。
+
+## 16 GitHub Pages 静态演示
+
+- 提示词：“发布到github能在github打开页面。”
+- 产出：新增 `js/chenfu-demo-data.js`（从本地 MySQL 导出 16 首歌曲、8 个歌单、3 个用户及收藏、播放历史）与 `js/chenfu-demo.js`（静态接口层）；`js/chenfu-api.js` 在 `github.io` 域名或带 `?chenfu-demo=1` 时自动切换到演示数据；同时把迷你播放器封面和音频兜底路径改为相对路径，适配 Pages 子目录。
+- 验证与修改：用 Node 桩环境逐一调用 `/api/home`、`/api/songs`、`/api/playlists`、`/api/search`、`/api/auth/*`、`/api/favorites`、`/api/history`、`/api/ai/recommend`、`/api/admin/*` 的增删改查，并验证未登录 401、普通用户 403 均通过；本地 Express + MySQL 真实接口逻辑完全未改动。
+- 说明：GitHub Pages 只能托管静态文件，无法运行 Node 与 MySQL，因此在线版只用于展示界面与交互，登录、收藏、后台数据保存在浏览器 localStorage 中。
