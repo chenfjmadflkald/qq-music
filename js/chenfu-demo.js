@@ -7,7 +7,7 @@ const CHENFU_STORE_KEY = 'chenfu_demo_store_v1';
 const CHENFU_NOTICE_KEY = 'chenfu_demo_notice_closed';
 const CHENFU_TOKEN_PREFIX = 'chenfu-demo-';
 const CHENFU_DEFAULT_AVATAR = 'images/chenfu-avatar.svg';
-const CHENFU_DEFAULT_COVER = 'images/chenfu-cover-01.svg';
+const CHENFU_DEFAULT_COVER = 'images/chenfu-cover-01.jpg';
 const CHENFU_DEFAULT_AUDIO = 'assets/chenfu-preview.mp3';
 
 const CHENFU_ENTITIES = {

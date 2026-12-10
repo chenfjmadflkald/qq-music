@@ -90,7 +90,7 @@ npm start
 ├── favorites.html / ai.html / about.html / admin.html
 ├── css/chenfu.css
 ├── js/chenfu-*.js
-├── images/chenfu-*.svg
+├── images/chenfu-*.jpg / *.svg
 ├── fonts/chenfu-icons.woff2
 ├── assets/chenfu-preview.mp3
 ├── backend/chenfu-server.js        服务入口：启动、静态资源、页面分发、错误处理

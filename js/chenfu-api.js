@@ -247,7 +247,7 @@ export function chenfuMountChrome(chenfuActive = '') {
     chenfuMini.id = 'chenfu-mini-player';
     chenfuMini.className = 'chenfu-mini-player';
     chenfuMini.hidden = true;
-    chenfuMini.innerHTML = `<a class="chenfu-mini-info-link" href="player.html"><img class="chenfu-mini-cover" src="images/chenfu-cover-01.svg" alt="当前歌曲"></a><a class="chenfu-mini-info" href="player.html"><div class="chenfu-mini-title"></div><p class="chenfu-mini-artist"></p></a><button class="chenfu-mini-button" data-chenfu-toggle aria-label="播放或暂停">${chenfuIcon('play_arrow')}</button><button class="chenfu-mini-button" data-chenfu-next aria-label="下一首">${chenfuIcon('skip_next')}</button>`;
+    chenfuMini.innerHTML = `<a class="chenfu-mini-info-link" href="player.html"><img class="chenfu-mini-cover" src="images/chenfu-cover-01.jpg" alt="当前歌曲"></a><a class="chenfu-mini-info" href="player.html"><div class="chenfu-mini-title"></div><p class="chenfu-mini-artist"></p></a><button class="chenfu-mini-button" data-chenfu-toggle aria-label="播放或暂停">${chenfuIcon('play_arrow')}</button><button class="chenfu-mini-button" data-chenfu-next aria-label="下一首">${chenfuIcon('skip_next')}</button>`;
     document.body.appendChild(chenfuMini);
     chenfuMini.querySelector('.chenfu-mini-info-link').addEventListener('click', (chenfuEvent) => {
       if (chenfuPlayerState.song) chenfuEvent.currentTarget.href = `player.html?id=${chenfuPlayerState.song.id}`;

@@ -16,7 +16,7 @@
 - 返回：推荐歌单、热门歌曲、最新歌曲。
 
 ```json
-{ "code": 0, "message": "ok", "data": { "playlists": [{ "id": 1, "title": "每日推荐：今天也要好心情", "cover": "/images/chenfu-cover-11.svg", "song_count": 6 }], "songs": [], "latest": [] } }
+{ "code": 0, "message": "ok", "data": { "playlists": [{ "id": 1, "title": "每日推荐：今天也要好心情", "cover": "/images/chenfu-cover-11.jpg", "song_count": 6 }], "songs": [], "latest": [] } }
 ```
 
 ## 2. 歌曲分页列表
@@ -149,7 +149,7 @@
 歌曲新增示例：
 
 ```json
-{ "title": "测试歌曲", "artist": "chenfu", "album": "青春", "genre": "流行", "duration": 210, "plays": 0, "cover": "/images/chenfu-cover-01.svg", "audio_url": "/assets/chenfu-preview.mp3", "description": "接口测试歌曲", "status": 1 }
+{ "title": "测试歌曲", "artist": "chenfu", "album": "青春", "genre": "流行", "duration": 210, "plays": 0, "cover": "/images/chenfu-cover-01.jpg", "audio_url": "/assets/chenfu-preview.mp3", "description": "接口测试歌曲", "status": 1 }
 ```
 
 用户新增示例：`{ "username": "testuser", "nickname": "测试用户", "password": "test123", "role": "user", "status": 1 }`。

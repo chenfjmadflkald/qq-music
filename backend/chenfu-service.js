@@ -11,14 +11,14 @@ export const CHENFU_ADMIN_ENTITIES = {
     table: 'chenfu_songs',
     search: ['title', 'artist', 'album'],
     fields: ['title', 'artist', 'album', 'cover', 'audio_url', 'genre', 'duration', 'description', 'lyrics', 'plays', 'release_date', 'status'],
-    defaults: { cover: '/images/chenfu-cover-01.svg', audio_url: '/assets/chenfu-preview.mp3', genre: '流行', duration: 210, plays: 0, status: 1 },
+    defaults: { cover: '/images/chenfu-cover-01.jpg', audio_url: '/assets/chenfu-preview.mp3', genre: '流行', duration: 210, plays: 0, status: 1 },
     required: ['title', 'artist']
   },
   playlists: {
     table: 'chenfu_playlists',
     search: ['title', 'subtitle', 'category'],
     fields: ['title', 'subtitle', 'cover', 'category', 'description', 'plays'],
-    defaults: { cover: '/images/chenfu-cover-02.svg', category: '推荐', plays: 0 },
+    defaults: { cover: '/images/chenfu-cover-02.jpg', category: '推荐', plays: 0 },
     required: ['title']
   },
   users: {
