@@ -2,7 +2,7 @@
 
 // GitHub Pages 静态演示数据：由本地 MySQL 自动导出，不包含密码或密码哈希。
 
-export const CHENFU_DEMO_VERSION = "2026-12-14T05:59:50.649Z";
+export const CHENFU_DEMO_VERSION = "2026-12-14T05:59:55.522Z";
 
 export const CHENFU_DEMO_SONGS = [
   {
@@ -308,22 +308,6 @@ export const CHENFU_DEMO_SONGS = [
     "release_date": null,
     "status": 1,
     "created_at": "2026-12-14 13:48:39"
-  },
-  {
-    "id": 25,
-    "title": "chenfu-sync-test",
-    "artist": "chenfu",
-    "album": "",
-    "cover": "images/chenfu-cover-01.jpg",
-    "audio_url": "assets/chenfu-preview.mp3",
-    "genre": "流行",
-    "duration": 210,
-    "description": null,
-    "lyrics": null,
-    "plays": 0,
-    "release_date": null,
-    "status": 1,
-    "created_at": "2026-12-14 13:59:50"
   }
 ];
 
