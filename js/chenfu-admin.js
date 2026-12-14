@@ -170,7 +170,11 @@ document.querySelector('#chenfu-edit-modal').addEventListener('click', (chenfuEv
 document.querySelector('#chenfu-edit-form').addEventListener('submit', async (chenfuEvent) => {
   chenfuEvent.preventDefault();
   const chenfuBody = Object.fromEntries(new FormData(chenfuEvent.currentTarget).entries());
-  ['duration', 'plays', 'status'].forEach((chenfuField) => { if (chenfuBody[chenfuField] !== undefined && chenfuBody[chenfuField] !== '') chenfuBody[chenfuField] = Number(chenfuBody[chenfuField]); });
+  if (!chenfuState.editing) Object.keys(chenfuBody).forEach((chenfuField) => { if (chenfuBody[chenfuField] === '') delete chenfuBody[chenfuField]; });
+  ['duration', 'plays', 'status'].forEach((chenfuField) => {
+    if (chenfuBody[chenfuField] === '') delete chenfuBody[chenfuField];
+    else if (chenfuBody[chenfuField] !== undefined) chenfuBody[chenfuField] = Number(chenfuBody[chenfuField]);
+  });
   if (!chenfuBody.password) delete chenfuBody.password;
   const chenfuSubmit = document.querySelector('#chenfu-modal-submit'); chenfuSubmit.disabled = true; chenfuSubmit.textContent = '保存中…';
   try { await chenfuApi(`/api/admin/${chenfuState.view}${chenfuState.editing ? `/${chenfuState.editing.id}` : ''}`, { method: chenfuState.editing ? 'PUT' : 'POST', body: chenfuBody }); chenfuToast('保存成功'); chenfuCloseModal(); chenfuLoadEntity(); } catch (chenfuError) { chenfuHandleError(chenfuError); } finally { chenfuSubmit.disabled = false; chenfuSubmit.textContent = '保存'; }
