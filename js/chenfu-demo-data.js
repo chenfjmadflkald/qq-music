@@ -1,5 +1,8 @@
 // 姓名：chenfu 学号：24001010609 时间：2026-12-07
-// GitHub Pages 静态演示数据：由本地 MySQL 真实导出，仅用于在线预览 UI，不含任何账号密码。
+
+// GitHub Pages 静态演示数据：由本地 MySQL 自动导出，不包含密码或密码哈希。
+
+export const CHENFU_DEMO_VERSION = "2026-12-14T05:59:50.649Z";
 
 export const CHENFU_DEMO_SONGS = [
   {
@@ -13,7 +16,7 @@ export const CHENFU_DEMO_SONGS = [
     "duration": 269,
     "description": "熟悉的吉他前奏响起，青春里的风与阳光也一起回来了。周杰伦用细腻的旋律记录那些没有说出口的心事。",
     "lyrics": "故事的小黄花\n从出生那年就飘着\n童年的荡秋千\n随记忆一直晃到现在\n\n吹着前奏望着天空\n我想起花瓣试着掉落\n为你翘课的那一天\n花落的那一天\n教室的那一间\n我怎么看不见",
-    "plays": 12863402,
+    "plays": 12863406,
     "release_date": "2003-07-31",
     "status": 1,
     "created_at": "2026-12-07 13:48:05"
@@ -29,7 +32,7 @@ export const CHENFU_DEMO_SONGS = [
     "duration": 296,
     "description": "诗一般的歌词与清澈编曲交织，像夏日午后掠过窗台的风，是关于初恋最温柔的注脚。",
     "lyrics": "窗外的麻雀\n在电线杆上多嘴\n你说这一句\n很有夏天的感觉\n\n手中的铅笔\n在纸上来来回回\n我用几行字形容你是我的谁",
-    "plays": 10682901,
+    "plays": 10682904,
     "release_date": "2004-08-03",
     "status": 1,
     "created_at": "2026-12-07 13:48:05"
@@ -173,7 +176,7 @@ export const CHENFU_DEMO_SONGS = [
     "duration": 184,
     "description": "柔软旋律像夜色里的一束微光，愿每个等待的人都能被温柔回应。",
     "lyrics": "若是月亮还没来\n路灯也可照窗台\n照着白色的山茶花微微开\n若是晨风还没来\n晚风也可吹入怀",
-    "plays": 20126600,
+    "plays": 20126601,
     "release_date": "2024-01-18",
     "status": 1,
     "created_at": "2026-12-07 13:48:05"
@@ -257,6 +260,70 @@ export const CHENFU_DEMO_SONGS = [
     "release_date": "2019-10-18",
     "status": 1,
     "created_at": "2026-12-07 13:48:05"
+  },
+  {
+    "id": 20,
+    "title": "小幸运",
+    "artist": "田馥甄",
+    "album": "我的少女时代 电影原声带",
+    "cover": "images/chenfu-cover-08.jpg",
+    "audio_url": "assets/chenfu-preview.mp3",
+    "genre": "流行",
+    "duration": 265,
+    "description": "通过后台新增功能添加的课程演示歌曲，可在前台搜索、播放与收藏。",
+    "lyrics": "[00:00.00] 小幸运\n[00:05.00] 田馥甄",
+    "plays": 23000000,
+    "release_date": "2015-10-21",
+    "status": 1,
+    "created_at": "2026-12-14 13:36:34"
+  },
+  {
+    "id": 23,
+    "title": "1",
+    "artist": "1",
+    "album": "",
+    "cover": "images/chenfu-cover-01.jpg",
+    "audio_url": "assets/chenfu-preview.mp3",
+    "genre": "流行",
+    "duration": 210,
+    "description": null,
+    "lyrics": null,
+    "plays": 1,
+    "release_date": null,
+    "status": 1,
+    "created_at": "2026-12-14 13:44:59"
+  },
+  {
+    "id": 24,
+    "title": "天天吃饭",
+    "artist": "666",
+    "album": "",
+    "cover": "images/chenfu-cover-01.jpg",
+    "audio_url": "assets/chenfu-preview.mp3",
+    "genre": "流行",
+    "duration": 210,
+    "description": null,
+    "lyrics": null,
+    "plays": 0,
+    "release_date": null,
+    "status": 1,
+    "created_at": "2026-12-14 13:48:39"
+  },
+  {
+    "id": 25,
+    "title": "chenfu-sync-test",
+    "artist": "chenfu",
+    "album": "",
+    "cover": "images/chenfu-cover-01.jpg",
+    "audio_url": "assets/chenfu-preview.mp3",
+    "genre": "流行",
+    "duration": 210,
+    "description": null,
+    "lyrics": null,
+    "plays": 0,
+    "release_date": null,
+    "status": 1,
+    "created_at": "2026-12-14 13:59:50"
   }
 ];
 
@@ -340,6 +407,16 @@ export const CHENFU_DEMO_PLAYLISTS = [
     "description": "用说唱、摇滚和电子节拍点燃运动状态，让汗水和音乐一起释放。",
     "plays": 1128000,
     "created_at": "2026-12-07 13:48:05"
+  },
+  {
+    "id": 10,
+    "title": "1",
+    "subtitle": "",
+    "cover": "images/chenfu-cover-02.jpg",
+    "category": "1",
+    "description": null,
+    "plays": 0,
+    "created_at": "2026-12-14 13:47:20"
   }
 ];
 
@@ -579,11 +656,6 @@ export const CHENFU_DEMO_FAVORITES = [
   },
   {
     "user_id": 2,
-    "song_id": 1,
-    "created_at": "2026-12-07 13:48:05"
-  },
-  {
-    "user_id": 2,
     "song_id": 7,
     "created_at": "2026-12-07 13:48:05"
   },
@@ -596,82 +668,10 @@ export const CHENFU_DEMO_FAVORITES = [
 
 export const CHENFU_DEMO_HISTORY = [
   {
-    "id": 15,
-    "user_id": 1,
-    "song_id": 2,
-    "played_at": "2026-12-07 14:46:55"
-  },
-  {
-    "id": 14,
+    "id": 1,
     "user_id": 1,
     "song_id": 1,
-    "played_at": "2026-12-07 14:46:39"
-  },
-  {
-    "id": 13,
-    "user_id": 1,
-    "song_id": 3,
-    "played_at": "2026-12-07 14:36:33"
-  },
-  {
-    "id": 12,
-    "user_id": 1,
-    "song_id": 2,
-    "played_at": "2026-12-07 14:34:55"
-  },
-  {
-    "id": 11,
-    "user_id": 1,
-    "song_id": 1,
-    "played_at": "2026-12-07 14:33:18"
-  },
-  {
-    "id": 10,
-    "user_id": 1,
-    "song_id": 9,
-    "played_at": "2026-12-07 14:31:40"
-  },
-  {
-    "id": 9,
-    "user_id": 1,
-    "song_id": 5,
-    "played_at": "2026-12-07 14:30:03"
-  },
-  {
-    "id": 8,
-    "user_id": 1,
-    "song_id": 3,
-    "played_at": "2026-12-07 14:28:26"
-  },
-  {
-    "id": 7,
-    "user_id": 1,
-    "song_id": 2,
-    "played_at": "2026-12-07 14:26:48"
-  },
-  {
-    "id": 6,
-    "user_id": 1,
-    "song_id": 1,
-    "played_at": "2026-12-07 14:25:11"
-  },
-  {
-    "id": 5,
-    "user_id": 1,
-    "song_id": 9,
-    "played_at": "2026-12-07 14:23:33"
-  },
-  {
-    "id": 4,
-    "user_id": 1,
-    "song_id": 5,
-    "played_at": "2026-12-07 14:21:56"
-  },
-  {
-    "id": 3,
-    "user_id": 1,
-    "song_id": 3,
-    "played_at": "2026-12-07 14:20:19"
+    "played_at": "2026-12-07 14:16:56"
   },
   {
     "id": 2,
@@ -680,9 +680,153 @@ export const CHENFU_DEMO_HISTORY = [
     "played_at": "2026-12-07 14:18:41"
   },
   {
-    "id": 1,
+    "id": 3,
+    "user_id": 1,
+    "song_id": 3,
+    "played_at": "2026-12-07 14:20:19"
+  },
+  {
+    "id": 4,
+    "user_id": 1,
+    "song_id": 5,
+    "played_at": "2026-12-07 14:21:56"
+  },
+  {
+    "id": 5,
+    "user_id": 1,
+    "song_id": 9,
+    "played_at": "2026-12-07 14:23:33"
+  },
+  {
+    "id": 6,
     "user_id": 1,
     "song_id": 1,
-    "played_at": "2026-12-07 14:16:56"
+    "played_at": "2026-12-07 14:25:11"
+  },
+  {
+    "id": 7,
+    "user_id": 1,
+    "song_id": 2,
+    "played_at": "2026-12-07 14:26:48"
+  },
+  {
+    "id": 8,
+    "user_id": 1,
+    "song_id": 3,
+    "played_at": "2026-12-07 14:28:26"
+  },
+  {
+    "id": 9,
+    "user_id": 1,
+    "song_id": 5,
+    "played_at": "2026-12-07 14:30:03"
+  },
+  {
+    "id": 10,
+    "user_id": 1,
+    "song_id": 9,
+    "played_at": "2026-12-07 14:31:40"
+  },
+  {
+    "id": 11,
+    "user_id": 1,
+    "song_id": 1,
+    "played_at": "2026-12-07 14:33:18"
+  },
+  {
+    "id": 12,
+    "user_id": 1,
+    "song_id": 2,
+    "played_at": "2026-12-07 14:34:55"
+  },
+  {
+    "id": 13,
+    "user_id": 1,
+    "song_id": 3,
+    "played_at": "2026-12-07 14:36:33"
+  },
+  {
+    "id": 14,
+    "user_id": 1,
+    "song_id": 1,
+    "played_at": "2026-12-07 14:46:39"
+  },
+  {
+    "id": 15,
+    "user_id": 1,
+    "song_id": 2,
+    "played_at": "2026-12-07 14:46:55"
+  },
+  {
+    "id": 16,
+    "user_id": 1,
+    "song_id": 2,
+    "played_at": "2026-12-10 13:58:47"
+  },
+  {
+    "id": 17,
+    "user_id": 2,
+    "song_id": 1,
+    "played_at": "2026-12-10 14:14:55"
+  },
+  {
+    "id": 18,
+    "user_id": 1,
+    "song_id": 1,
+    "played_at": "2026-12-10 14:38:19"
+  },
+  {
+    "id": 19,
+    "user_id": 1,
+    "song_id": 1,
+    "played_at": "2026-12-10 14:50:54"
+  },
+  {
+    "id": 20,
+    "user_id": 1,
+    "song_id": 1,
+    "played_at": "2026-12-10 14:50:57"
+  },
+  {
+    "id": 21,
+    "user_id": 1,
+    "song_id": 2,
+    "played_at": "2026-12-10 14:50:59"
+  },
+  {
+    "id": 22,
+    "user_id": 1,
+    "song_id": 2,
+    "played_at": "2026-12-10 14:51:08"
+  },
+  {
+    "id": 23,
+    "user_id": 1,
+    "song_id": 1,
+    "played_at": "2026-12-10 14:51:18"
+  },
+  {
+    "id": 24,
+    "user_id": 1,
+    "song_id": 11,
+    "played_at": "2026-12-10 14:51:23"
+  },
+  {
+    "id": 25,
+    "user_id": 1,
+    "song_id": 1,
+    "played_at": "2026-12-10 14:51:36"
+  },
+  {
+    "id": 26,
+    "user_id": 1,
+    "song_id": 1,
+    "played_at": "2026-12-10 14:51:36"
+  },
+  {
+    "id": 27,
+    "user_id": 1,
+    "song_id": 23,
+    "played_at": "2026-12-14 13:45:09"
   }
 ];
