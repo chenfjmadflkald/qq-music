@@ -1,9 +1,9 @@
 // 姓名：chenfu 学号：24001010609 时间：2026-12-07
 // GitHub Pages 静态演示层：只在 github.io 域名或带 ?chenfu-demo=1 时启用。
 // 本地运行 Express + MySQL 时完全不会加载本文件，答辩仍使用真实后端。
-import { CHENFU_DEMO_SONGS, CHENFU_DEMO_PLAYLISTS, CHENFU_DEMO_PLAYLIST_SONGS, CHENFU_DEMO_USERS, CHENFU_DEMO_FAVORITES, CHENFU_DEMO_HISTORY } from './chenfu-demo-data.js';
+import { CHENFU_DEMO_VERSION, CHENFU_DEMO_SONGS, CHENFU_DEMO_PLAYLISTS, CHENFU_DEMO_PLAYLIST_SONGS, CHENFU_DEMO_USERS, CHENFU_DEMO_FAVORITES, CHENFU_DEMO_HISTORY } from './chenfu-demo-data.js';
 
-const CHENFU_STORE_KEY = 'chenfu_demo_store_v1';
+const CHENFU_STORE_KEY = `chenfu_demo_store_${CHENFU_DEMO_VERSION}`;
 const CHENFU_NOTICE_KEY = 'chenfu_demo_notice_closed';
 const CHENFU_TOKEN_PREFIX = 'chenfu-demo-';
 const CHENFU_DEFAULT_AVATAR = 'images/chenfu-avatar.svg';

@@ -151,7 +151,11 @@ function chenfuCloseModal() { document.querySelector('#chenfu-edit-modal').class
 
 async function chenfuDeleteItem(chenfuId) {
   if (!confirm(`确定删除这条${chenfuEntityLabels[chenfuState.view]}记录吗？该操作不可撤销。`)) return;
-  try { await chenfuApi(`/api/admin/${chenfuState.view}/${chenfuId}`, { method: 'DELETE' }); chenfuToast('删除成功'); chenfuLoadEntity(); } catch (chenfuError) { chenfuHandleError(chenfuError); }
+  try {
+    const chenfuResult = await chenfuApi(`/api/admin/${chenfuState.view}/${chenfuId}`, { method: 'DELETE' });
+    chenfuToast(chenfuResult?.githubSync?.ok === false ? '删除成功，但 GitHub 同步失败' : chenfuResult?.githubSync?.ok ? '删除成功，已同步 GitHub' : '删除成功');
+    chenfuLoadEntity();
+  } catch (chenfuError) { chenfuHandleError(chenfuError); }
 }
 
 function chenfuHandleError(chenfuError) { if (chenfuError.code === 401) chenfuRedirectLogin(); else chenfuToast(chenfuError.message); }
@@ -177,7 +181,12 @@ document.querySelector('#chenfu-edit-form').addEventListener('submit', async (ch
   });
   if (!chenfuBody.password) delete chenfuBody.password;
   const chenfuSubmit = document.querySelector('#chenfu-modal-submit'); chenfuSubmit.disabled = true; chenfuSubmit.textContent = '保存中…';
-  try { await chenfuApi(`/api/admin/${chenfuState.view}${chenfuState.editing ? `/${chenfuState.editing.id}` : ''}`, { method: chenfuState.editing ? 'PUT' : 'POST', body: chenfuBody }); chenfuToast('保存成功'); chenfuCloseModal(); chenfuLoadEntity(); } catch (chenfuError) { chenfuHandleError(chenfuError); } finally { chenfuSubmit.disabled = false; chenfuSubmit.textContent = '保存'; }
+  try {
+    const chenfuResult = await chenfuApi(`/api/admin/${chenfuState.view}${chenfuState.editing ? `/${chenfuState.editing.id}` : ''}`, { method: chenfuState.editing ? 'PUT' : 'POST', body: chenfuBody });
+    chenfuToast(chenfuResult?.githubSync?.ok === false ? '保存成功，但 GitHub 同步失败' : chenfuResult?.githubSync?.ok ? '保存成功，已同步 GitHub' : '保存成功');
+    chenfuCloseModal();
+    chenfuLoadEntity();
+  } catch (chenfuError) { chenfuHandleError(chenfuError); } finally { chenfuSubmit.disabled = false; chenfuSubmit.textContent = '保存'; }
 });
 document.querySelector('#chenfu-admin-logout').addEventListener('click', () => { chenfuClearAuth(); location.href = 'login.html'; });
 window.addEventListener('resize', () => { if (chenfuState.view === 'dashboard') chenfuLoadDashboard(); });

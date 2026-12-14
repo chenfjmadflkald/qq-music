@@ -4,6 +4,7 @@
 import bcrypt from 'bcryptjs';
 import { chenfuQuery } from './chenfu-db.js';
 import { chenfuSignToken } from './chenfu-auth.js';
+import { chenfuSyncGithub } from './chenfu-github-sync.js';
 
 // 后台可管理的实体白名单：表名、可写字段、搜索字段、默认值与必填项
 export const CHENFU_ADMIN_ENTITIES = {
@@ -39,6 +40,15 @@ export function chenfuFail(chenfuMessage, chenfuStatus = 400) {
   const chenfuError = new Error(chenfuMessage);
   chenfuError.chenfuStatus = chenfuStatus;
   return chenfuError;
+}
+
+async function chenfuAfterAdminWrite() {
+  try {
+    return await chenfuSyncGithub();
+  } catch (chenfuError) {
+    console.error('[GitHub 同步失败]', chenfuError.message);
+    return { ok: false, message: '数据已保存，但 GitHub 同步失败' };
+  }
 }
 
 export function chenfuPagination(chenfuReq, chenfuDefaultSize = 10) {
@@ -346,7 +356,7 @@ export async function chenfuAdminCreate(chenfuEntity, chenfuBody) {
       `INSERT INTO ${chenfuConfig.table} (${chenfuColumns.join(',')}) VALUES (${chenfuColumns.map(() => '?').join(',')})`,
       chenfuColumns.map((chenfuField) => chenfuData[chenfuField])
     );
-    return chenfuOk({ id: chenfuResult.insertId }, '新增成功', 201);
+    return chenfuOk({ id: chenfuResult.insertId, githubSync: await chenfuAfterAdminWrite() }, '新增成功', 201);
   } catch (chenfuError) {
     if (chenfuError.code === 'ER_DUP_ENTRY') throw chenfuFail('用户名已存在', 409);
     throw chenfuError;
@@ -372,7 +382,7 @@ export async function chenfuAdminUpdate(chenfuEntity, chenfuId, chenfuBody) {
       [...chenfuColumns.map((chenfuField) => chenfuData[chenfuField]), chenfuId]
     );
     if (!chenfuResult.affectedRows) throw chenfuFail('记录不存在', 404);
-    return chenfuOk({ id: Number(chenfuId) }, '修改成功');
+    return chenfuOk({ id: Number(chenfuId), githubSync: await chenfuAfterAdminWrite() }, '修改成功');
   } catch (chenfuError) {
     if (chenfuError.code === 'ER_DUP_ENTRY') throw chenfuFail('用户名已存在', 409);
     throw chenfuError;
@@ -384,5 +394,5 @@ export async function chenfuAdminDelete(chenfuEntity, chenfuId, chenfuCurrentUse
   if (chenfuEntity === 'users' && Number(chenfuId) === chenfuCurrentUserId) throw chenfuFail('不能删除当前登录账号');
   const chenfuResult = await chenfuQuery(`DELETE FROM ${chenfuConfig.table} WHERE id = ?`, [chenfuId]);
   if (!chenfuResult.affectedRows) throw chenfuFail('记录不存在', 404);
-  return chenfuOk(null, '删除成功');
+  return chenfuOk({ githubSync: await chenfuAfterAdminWrite() }, '删除成功');
 }

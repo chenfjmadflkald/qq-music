@@ -92,7 +92,7 @@ chenfu_playlists ──< chenfu_playlist_songs >── chenfu_songs
 初始化 SQL 包含：
 
 - `chenfu_users`：3 个账号。管理员 `chenfu / 123456`，学生 `24001010609 / 123456`，普通用户 `musicfan / 123456`。SQL 内只保存 bcrypt 哈希。
-- `chenfu_songs`：16 首华语歌曲，覆盖流行、摇滚、说唱、民谣、经典、电子 6 个流派，含详情简介、歌词、播放量和发行日期。
+- `chenfu_songs`：初始 16 首华语歌曲，覆盖流行、摇滚、说唱、民谣、经典、电子 6 个流派，含详情简介、歌词、播放量和发行日期；后续通过后台新增的歌曲会同步到 GitHub Pages 演示数据，实际数量以数据库为准。
 - `chenfu_playlists`：8 张歌单，覆盖推荐、华语、流行、情绪、学习、运动分类。
 - `chenfu_playlist_songs`：36 条排序关联，保证每张歌单详情有多首歌曲。
 - `chenfu_favorites`：学生账号预置 3 首收藏，便于验证个人中心。
