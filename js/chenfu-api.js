@@ -235,9 +235,9 @@ export function chenfuMountChrome(chenfuActive = '') {
   if (chenfuNavHost) {
     const chenfuItems = [
       ['home', 'index', '首页', 'index.html'],
-      ['explore', 'list', '音乐馆', 'list.html'],
-      ['auto_awesome', 'ai', 'AI 助手', 'ai.html'],
-      ['search', 'search', '搜索', 'search.html'],
+      ['play_circle', 'video', '视频', 'video.html'],
+      ['music_note', 'shuage', '刷歌', 'shuage.html'],
+      ['auto_awesome', 'xingguang', '星光', 'xingguang.html'],
       ['person', 'profile', '我的', 'profile.html']
     ];
     chenfuNavHost.innerHTML = `<footer class="chenfu-bottom-nav">${chenfuItems.map(([chenfuIconName, chenfuKey, chenfuLabel, chenfuHref]) => `<a class="chenfu-nav-item ${chenfuKey === 'ai' ? 'chenfu-nav-ai' : ''} ${chenfuActive === chenfuKey ? 'chenfu-active' : ''}" href="${chenfuHref}">${chenfuIcon(chenfuIconName)}<span>${chenfuLabel}</span></a>`).join('')}</footer>`;

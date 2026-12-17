@@ -1,0 +1,54 @@
+<!-- 姓名：chenfu 学号：24001010609 时间：2026-12-07 -->
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0d0d10">
+  <meta name="description" content="chenfu 的 QQ 音乐视频页">
+  <title>视频 - QQ音乐</title>
+  <link rel="stylesheet" href="css/chenfu.css">
+</head>
+<body class="chenfu-no-mini chenfu-vd-body">
+  <div class="chenfu-app chenfu-vd-app">
+    <header class="chenfu-vd-header">
+      <nav class="chenfu-vd-tabs" id="chenfu-vd-tabs" aria-label="视频频道">
+        <button class="chenfu-vd-tab chenfu-active" data-feed="discover">发现</button>
+        <button class="chenfu-vd-tab" data-feed="hear">听见</button>
+        <button class="chenfu-vd-tab" data-feed="live">直播</button>
+        <button class="chenfu-vd-tab" data-feed="friend">交友</button>
+        <button class="chenfu-vd-tab" data-feed="see">看见</button>
+        <button class="chenfu-vd-tab" data-feed="interact">互动</button>
+        <button class="chenfu-vd-tab" data-feed="play">约玩</button>
+      </nav>
+    </header>
+    <div class="chenfu-vd-stage" id="chenfu-vd-stage">
+      <div class="chenfu-vd-media">
+        <img class="chenfu-vd-cover" id="chenfu-vd-cover" src="images/chenfu-cover-01.jpg" alt="MV 画面">
+        <span class="chenfu-vd-watermark">QQ音乐 · MV</span>
+        <button class="chenfu-vd-play" id="chenfu-vd-play" aria-label="播放或暂停"><span class="chenfu-icon">play_arrow</span></button>
+      </div>
+      <aside class="chenfu-vd-rail">
+        <button class="chenfu-vd-action" id="chenfu-vd-like"><span class="chenfu-icon">favorite</span><em id="chenfu-vd-like-count">500</em></button>
+        <button class="chenfu-vd-action" id="chenfu-vd-comment"><span class="chenfu-icon">chat_bubble</span><em>94</em></button>
+        <button class="chenfu-vd-action" id="chenfu-vd-collect"><span class="chenfu-icon">library_music</span><em>收藏</em></button>
+        <button class="chenfu-vd-action" id="chenfu-vd-share"><span class="chenfu-icon">open_in_new</span><em>分享</em></button>
+        <button class="chenfu-vd-action" id="chenfu-vd-ring"><span class="chenfu-icon">settings</span><em>做铃声</em></button>
+      </aside>
+      <div class="chenfu-vd-meta">
+        <div class="chenfu-vd-author">
+          <span class="chenfu-vd-avatar"><span class="chenfu-icon">person</span></span>
+          <strong id="chenfu-vd-author">梁静茹</strong>
+          <button class="chenfu-vd-follow" id="chenfu-vd-follow">关注</button>
+        </div>
+        <p class="chenfu-vd-caption" id="chenfu-vd-caption">梁静茹《你还在不在》MV</p>
+        <p class="chenfu-vd-desc" id="chenfu-vd-desc">有人说爱情不一定会长久，但那一刻的心动是真的。</p>
+        <div class="chenfu-vd-note"><span class="chenfu-icon">music_note</span><span id="chenfu-vd-note">你还在不在-梁静茹</span><span class="chenfu-icon chenfu-vd-note-heart">favorite</span></div>
+      </div>
+      <a class="chenfu-vd-search" id="chenfu-vd-search" href="search.html"><span class="chenfu-icon">search</span><span id="chenfu-vd-search-text">相关搜索 · 梁静茹更多相关视频</span><span class="chenfu-icon">chevron_right</span></a>
+    </div>
+    <div id="chenfu-bottom-nav"></div>
+  </div>
+  <script type="module" src="js/chenfu-video.js"></script>
+</body>
+</html>

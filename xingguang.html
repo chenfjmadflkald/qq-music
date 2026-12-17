@@ -1,0 +1,61 @@
+<!-- 姓名：chenfu 学号：24001010609 时间：2026-12-07 -->
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="chenfu 的 QQ 音乐星光频道页">
+  <title>星光 - QQ音乐</title>
+  <link rel="stylesheet" href="css/chenfu.css">
+</head>
+<body>
+  <div class="chenfu-app chenfu-xg-app">
+    <header class="chenfu-xg-header">
+      <nav class="chenfu-xg-tabs" id="chenfu-xg-tabs" aria-label="星光频道">
+        <a class="chenfu-xg-tab chenfu-active" data-channel="star" href="xingguang.html?channel=star">星光</a>
+        <a class="chenfu-xg-tab" data-channel="bubble" href="xingguang.html?channel=bubble">bubble</a>
+        <a class="chenfu-xg-tab" data-channel="dm" href="xingguang.html?channel=dm">DM</a>
+        <a class="chenfu-xg-tab" data-channel="game" href="xingguang.html?channel=game">小游戏</a>
+        <a class="chenfu-xg-tab" data-channel="ai" href="xingguang.html?channel=ai">AI互动</a>
+        <a class="chenfu-xg-tab" data-channel="party" href="xingguang.html?channel=party">派对</a>
+      </nav>
+    </header>
+    <main class="chenfu-main chenfu-xg-main">
+      <section class="chenfu-xg-view" id="chenfu-xg-star-view">
+        <div class="chenfu-xg-banner" id="chenfu-xg-banner">
+          <div class="chenfu-xg-banner-track" id="chenfu-xg-track"></div>
+          <div class="chenfu-xg-banner-bar">
+            <span class="chenfu-xg-banner-note" id="chenfu-xg-note">歌词卡｜《是名王菲》歌词卡上线，来收藏全新卡面</span>
+            <span class="chenfu-xg-dots" id="chenfu-xg-dots"></span>
+          </div>
+        </div>
+        <nav class="chenfu-xg-quick" aria-label="星光快捷功能">
+          <a class="chenfu-xg-quick-item" href="vip.html"><span class="chenfu-xg-quick-icon"><span class="chenfu-icon">headphones</span></span><span>周边</span></a>
+          <a class="chenfu-xg-quick-item" href="player.html"><span class="chenfu-xg-quick-icon"><span class="chenfu-icon">library_music</span></span><span>歌词卡</span></a>
+          <a class="chenfu-xg-quick-item" href="xingguang.html?channel=game"><span class="chenfu-xg-quick-icon"><span class="chenfu-icon">play_circle</span></span><span>小游戏</span></a>
+          <a class="chenfu-xg-quick-item" href="vip.html"><span class="chenfu-xg-quick-icon"><span class="chenfu-icon">badge</span></span><span>星光卡</span></a>
+          <a class="chenfu-xg-quick-item" href="list.html?view=playlists"><span class="chenfu-xg-quick-icon"><span class="chenfu-icon">category</span></span><span>农场</span></a>
+        </nav>
+        <section class="chenfu-xg-section">
+          <div class="chenfu-xg-section-head">
+            <h2 class="chenfu-xg-title">大家都在看</h2>
+            <a class="chenfu-xg-more" href="list.html?view=playlists">更多推荐<span class="chenfu-icon">chevron_right</span></a>
+          </div>
+          <div class="chenfu-xg-card-row" id="chenfu-xg-cards"></div>
+        </section>
+      </section>
+      <section class="chenfu-xg-view" id="chenfu-xg-channel-view" hidden>
+        <div class="chenfu-xg-channel">
+          <p class="chenfu-xg-channel-tag" id="chenfu-xg-channel-tag">bubble</p>
+          <h2 class="chenfu-xg-channel-title" id="chenfu-xg-channel-title">bubble 广场</h2>
+          <p class="chenfu-xg-channel-desc" id="chenfu-xg-channel-desc">发现同好们的音乐动态</p>
+          <div class="chenfu-xg-entry-grid" id="chenfu-xg-entries"></div>
+        </div>
+      </section>
+    </main>
+    <div id="chenfu-bottom-nav"></div>
+  </div>
+  <script type="module" src="js/chenfu-xingguang.js"></script>
+</body>
+</html>

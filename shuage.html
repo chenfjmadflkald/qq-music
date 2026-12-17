@@ -1,0 +1,61 @@
+<!-- 姓名：chenfu 学号：24001010609 时间：2026-12-07 -->
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#1b1a1f">
+  <meta name="description" content="chenfu 的 QQ 音乐刷歌页">
+  <title>刷歌 - QQ音乐</title>
+  <link rel="stylesheet" href="css/chenfu.css">
+</head>
+<body class="chenfu-no-mini chenfu-sg-body">
+  <div class="chenfu-app chenfu-sg-app">
+    <div class="chenfu-sg-bg" id="chenfu-sg-bg"></div>
+    <div class="chenfu-sg-mask"></div>
+    <header class="chenfu-sg-top">
+      <button class="chenfu-sg-icon-button" id="chenfu-sg-back" aria-label="退出刷歌"><span class="chenfu-icon">keyboard_arrow_down</span></button>
+      <span class="chenfu-sg-capsule"><span class="chenfu-icon">headphones</span>听歌 30 秒</span>
+      <button class="chenfu-sg-icon-button" id="chenfu-sg-more" aria-label="更多"><span class="chenfu-icon">more_horiz</span></button>
+    </header>
+    <div class="chenfu-sg-mood" id="chenfu-sg-mood">
+      <div class="chenfu-sg-mood-head">
+        <p id="chenfu-sg-mood-text">午休时间，选个放松模式歇一歇</p>
+        <button class="chenfu-sg-icon-button chenfu-sg-mood-close" id="chenfu-sg-mood-close" aria-label="关闭推荐"><span class="chenfu-icon">close</span></button>
+      </div>
+      <div class="chenfu-sg-mood-row">
+        <button class="chenfu-sg-mood-item" data-mood="familiar"><span class="chenfu-icon">favorite</span><span>熟悉</span></button>
+        <button class="chenfu-sg-mood-item" data-mood="dj"><span class="chenfu-icon">play_circle</span><span>动感DJ</span></button>
+        <button class="chenfu-sg-mood-item" data-mood="walk"><span class="chenfu-icon">history</span><span>散步</span></button>
+        <button class="chenfu-sg-mood-item" data-mood="hot"><span class="chenfu-icon">local_fire_department</span><span>热门</span></button>
+      </div>
+    </div>
+    <div class="chenfu-sg-vertical" id="chenfu-sg-vertical"></div>
+    <div class="chenfu-sg-actions">
+      <button class="chenfu-sg-action" id="chenfu-sg-comment"><span class="chenfu-icon">chat_bubble</span><em>3w+</em></button>
+      <button class="chenfu-sg-action" id="chenfu-sg-like"><span class="chenfu-icon">favorite</span><em id="chenfu-sg-like-count">1500w+</em></button>
+    </div>
+    <div class="chenfu-sg-info">
+      <h1 class="chenfu-sg-title" id="chenfu-sg-title">山楂树の恋</h1>
+      <div class="chenfu-sg-meta">
+        <span class="chenfu-sg-artist" id="chenfu-sg-artist">程佳佳</span>
+        <span class="chenfu-sg-listeners">1k人在听</span>
+      </div>
+      <p class="chenfu-sg-line" id="chenfu-sg-album">曲：大能人</p>
+      <p class="chenfu-sg-line" id="chenfu-sg-desc">我的山楂树之恋</p>
+    </div>
+    <div class="chenfu-sg-progress">
+      <input class="chenfu-sg-range" id="chenfu-sg-range" type="range" min="0" max="1000" value="0" aria-label="播放进度">
+      <div class="chenfu-sg-time"><span id="chenfu-sg-current">00:00</span><span id="chenfu-sg-duration">00:00</span></div>
+    </div>
+    <div class="chenfu-sg-controls">
+      <button class="chenfu-sg-control" id="chenfu-sg-repeat" aria-label="循环模式"><span class="chenfu-icon">repeat</span></button>
+      <button class="chenfu-sg-control" id="chenfu-sg-prev" aria-label="上一首"><span class="chenfu-icon">skip_previous</span></button>
+      <button class="chenfu-sg-main" id="chenfu-sg-play" aria-label="播放或暂停"><span class="chenfu-icon">play_arrow</span></button>
+      <button class="chenfu-sg-control" id="chenfu-sg-next" aria-label="下一首"><span class="chenfu-icon">skip_next</span></button>
+      <button class="chenfu-sg-control" id="chenfu-sg-list" aria-label="播放列表"><span class="chenfu-icon">queue_music</span></button>
+    </div>
+  </div>
+  <script type="module" src="js/chenfu-shuage.js"></script>
+</body>
+</html>
