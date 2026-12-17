@@ -2,7 +2,7 @@
 
 // GitHub Pages 静态演示数据：由本地 MySQL 自动导出，不包含密码或密码哈希。
 
-export const CHENFU_DEMO_VERSION = "2026-12-17T05:33:41.504Z";
+export const CHENFU_DEMO_VERSION = "2026-12-17T05:39:49.578Z";
 
 export const CHENFU_DEMO_SONGS = [
   {
@@ -16,7 +16,7 @@ export const CHENFU_DEMO_SONGS = [
     "duration": 269,
     "description": "熟悉的吉他前奏响起，青春里的风与阳光也一起回来了。周杰伦用细腻的旋律记录那些没有说出口的心事。",
     "lyrics": "故事的小黄花\n从出生那年就飘着\n童年的荡秋千\n随记忆一直晃到现在\n\n吹着前奏望着天空\n我想起花瓣试着掉落\n为你翘课的那一天\n花落的那一天\n教室的那一间\n我怎么看不见",
-    "plays": 12863406,
+    "plays": 12863407,
     "release_date": "2003-07-31",
     "status": 1,
     "created_at": "2026-12-07 13:48:05"
@@ -340,6 +340,22 @@ export const CHENFU_DEMO_SONGS = [
     "release_date": null,
     "status": 1,
     "created_at": "2026-12-17 13:33:41"
+  },
+  {
+    "id": 28,
+    "title": "3333",
+    "artist": "3333",
+    "album": "",
+    "cover": "images/chenfu-cover-01.jpg",
+    "audio_url": "assets/chenfu-preview.mp3",
+    "genre": "流行",
+    "duration": 210,
+    "description": null,
+    "lyrics": null,
+    "plays": 0,
+    "release_date": null,
+    "status": 1,
+    "created_at": "2026-12-17 13:39:49"
   }
 ];
 
@@ -668,7 +684,7 @@ export const CHENFU_DEMO_FAVORITES = [
   {
     "user_id": 1,
     "song_id": 1,
-    "created_at": "2026-12-07 14:13:38"
+    "created_at": "2026-12-17 13:39:12"
   },
   {
     "user_id": 2,
@@ -844,5 +860,11 @@ export const CHENFU_DEMO_HISTORY = [
     "user_id": 1,
     "song_id": 23,
     "played_at": "2026-12-14 13:45:09"
+  },
+  {
+    "id": 28,
+    "user_id": 1,
+    "song_id": 1,
+    "played_at": "2026-12-17 13:39:14"
   }
 ];
