@@ -21,7 +21,7 @@
 
 | 页面 | 功能 |
 |---|---|
-| `index.html` | 搜索胶囊、频道 Tab、天气与推荐三卡横滑、为你推荐、也在听、会员横幅、新歌 |
+| `index.html` | 搜索胶囊、频道 Tab、海报卡自动轮播（Music Buddy/TOP Fav/Star Mix/New Songs/Daily 30/For You）、为你推荐、也在听、会员横幅、新歌 |
 | `list.html` | 热门/最新榜单、流派筛选、歌单分类、分页 |
 | `detail.html` | 通过 `?id=` 加载歌单详情、播放全部、整单收藏、相关推荐 |
 | `player.html` | 本地音频、唱片动画、歌词联动、进度、上下首、收藏、下载、Canvas 频谱 |

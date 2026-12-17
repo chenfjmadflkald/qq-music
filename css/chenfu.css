@@ -562,24 +562,38 @@ input{min-width:0}
 .chenfu-home-channels::-webkit-scrollbar{display:none}
 .chenfu-home-channel{flex:0 0 auto;color:#5c6661;font-size:15px;transition:color .2s,font-size .2s}
 .chenfu-home-channel.chenfu-active{color:#18211d;font-size:17px;font-weight:800}
-.chenfu-home-deck{display:flex;gap:10px;margin-top:4px;padding:0 16px 4px;overflow-x:auto;scrollbar-width:none}
+.chenfu-home-deck{display:flex;gap:10px;margin-top:6px;padding:2px 16px 6px;overflow-x:auto;scroll-behavior:smooth;scrollbar-width:none}
 .chenfu-home-deck::-webkit-scrollbar{display:none}
-.chenfu-deck-card{position:relative;flex:0 0 46%;min-height:198px;padding:14px 12px 12px;border-radius:14px;overflow:hidden;color:#fff}
-.chenfu-deck-weather{background:linear-gradient(170deg,#6f8fe8,#9db4f2 58%,#c9d6f8)}
-.chenfu-deck-weather-top strong{font-size:33px;font-weight:700;letter-spacing:-1px}
-.chenfu-deck-weather-top span{margin-left:6px;font-size:12px}
-.chenfu-deck-cloud{position:absolute;right:-4px;top:78px;width:102px;height:34px;border-radius:18px;background:rgba(255,255,255,.88);box-shadow:26px 12px 0 -6px rgba(255,255,255,.88)}
-.chenfu-deck-user{position:absolute;left:12px;bottom:12px;display:flex;align-items:center;gap:6px;font-size:12px}
-.chenfu-deck-user em{font-style:normal;padding:1px 6px;border-radius:8px;background:rgba(255,255,255,.28);font-size:10px}
-.chenfu-deck-foryou{background:linear-gradient(165deg,#b39a63,#d5bc84 55%,#eee0ba);color:#3d2f16}
+.chenfu-deck-card{position:relative;flex:0 0 46%;min-height:206px;padding:12px;border-radius:16px;overflow:hidden;color:#fff;transition:transform .25s}
+.chenfu-deck-card:active{transform:scale(.97)}
+.chenfu-deck-pic{position:absolute;z-index:1;inset:0;width:100%;height:100%;object-fit:cover}
+.chenfu-deck-head{position:relative;z-index:3;display:block}
+.chenfu-deck-head strong{display:block;font-size:17px;font-weight:800;line-height:1.2;letter-spacing:.2px}
+.chenfu-deck-head em{display:block;margin-top:3px;font-size:10.5px;font-style:normal;opacity:.66}
+.chenfu-deck-foot{position:absolute;z-index:3;left:12px;right:42px;bottom:12px;overflow:hidden;font-size:10px;line-height:1.4;white-space:nowrap;text-overflow:ellipsis;opacity:.86}
+.chenfu-deck-play{position:absolute;z-index:4;right:11px;bottom:10px;width:29px;height:29px;display:grid;place-items:center;border-radius:50%;background:#fff;color:#191b1a;box-shadow:0 4px 10px rgba(0,0,0,.22)}
+.chenfu-deck-play .chenfu-icon{font-size:19px}
+.chenfu-deck-buddy{background:#eceeea;color:#20241f}
+.chenfu-deck-buddy .chenfu-deck-pic{inset:52px 10px 42px;width:auto;height:auto;border-radius:10px;box-shadow:0 8px 18px rgba(35,45,38,.14)}
+.chenfu-deck-note{position:absolute;z-index:3;left:12px;right:12px;bottom:15px;overflow:hidden;color:#5d655e;font-size:10px;white-space:nowrap;text-overflow:ellipsis}
+.chenfu-deck-neon{background:radial-gradient(120% 95% at 82% 0%,#2d1334 0%,#0b0a0c 58%)}
+.chenfu-deck-neon-mid{position:absolute;z-index:3;left:12px;right:8px;top:76px;display:block}
+.chenfu-deck-neon-mid em{display:block;font-size:23px;font-weight:800;font-style:normal;line-height:1;letter-spacing:-.5px;background:linear-gradient(92deg,#c08bff,#ff5fa8 62%,#9a7bff);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 9px rgba(220,110,255,.55))}
+.chenfu-deck-neon-mid i{display:block;margin-top:7px;color:rgba(255,255,255,.5);font-size:8.5px;font-style:normal;letter-spacing:1.1px;text-transform:uppercase}
+.chenfu-deck-star{background:#141416}
+.chenfu-deck-star .chenfu-deck-pic{object-position:center 22%}
+.chenfu-deck-star::after{content:"";position:absolute;z-index:2;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.55) 0%,rgba(0,0,0,0) 42%,rgba(0,0,0,.62) 100%)}
+.chenfu-deck-vinyl{background:linear-gradient(160deg,#5c5bff 0%,#7d54e8 42%,#b45ad0 100%)}
+.chenfu-deck-disc{position:absolute;z-index:2;left:50%;top:56%;width:88px;height:88px;margin:-44px 0 0 -44px;border-radius:50%;background:radial-gradient(circle,#ffd9a8 0 5%,#b06bff 6% 15%,#0f0d16 16% 22%,#1c1926 23% 34%,#0f0d16 35% 40%,#1c1926 41% 55%,#0f0d16 56% 61%,#1c1926 62% 100%);box-shadow:0 12px 26px rgba(20,10,40,.45),inset 0 0 0 1px rgba(255,255,255,.08)}
+.chenfu-deck-disc::after{content:"";position:absolute;left:50%;top:50%;width:16px;height:16px;margin:-8px 0 0 -8px;border-radius:50%;background:rgba(255,255,255,.18);box-shadow:0 0 0 1px rgba(255,255,255,.22)}
 .chenfu-deck-daily{background:linear-gradient(165deg,#3f8f6d,#5fb08a 58%,#8cc9a9)}
-.chenfu-deck-kicker{font-size:17px;font-weight:800;letter-spacing:.3px}
-.chenfu-deck-foryou .chenfu-deck-kicker{font-style:italic}
-.chenfu-deck-title{margin-top:2px;font-size:11px;opacity:.86}
-.chenfu-deck-cover{position:absolute;left:12px;right:12px;top:66px;height:82px;border-radius:8px;background-position:center;background-size:cover;box-shadow:0 6px 14px rgba(0,0,0,.18)}
-.chenfu-deck-play{position:absolute;right:14px;bottom:38px;width:30px;height:30px;display:grid;place-items:center;border-radius:50%;background:rgba(0,0,0,.5);color:#fff}
-.chenfu-deck-play .chenfu-icon{font-size:20px}
-.chenfu-deck-foot{position:absolute;left:12px;right:40px;bottom:12px;overflow:hidden;font-size:10px;opacity:.85;white-space:nowrap;text-overflow:ellipsis}
+.chenfu-deck-daily .chenfu-deck-pic{opacity:.55}
+.chenfu-deck-daily::after{content:"";position:absolute;z-index:2;inset:0;background:linear-gradient(180deg,rgba(20,60,44,.12),rgba(20,60,44,.58))}
+.chenfu-deck-foryou{background:linear-gradient(165deg,#b39a63,#d5bc84 55%,#eee0ba);color:#3d2f16}
+.chenfu-deck-foryou .chenfu-deck-pic{inset:52px 0 0;width:auto;height:auto}
+.chenfu-deck-foryou::after{content:"";position:absolute;z-index:2;left:0;right:0;bottom:0;height:58px;background:linear-gradient(180deg,rgba(60,45,18,0),rgba(60,45,18,.74))}
+.chenfu-deck-foryou .chenfu-deck-foot{color:#fff;opacity:.94}
+.chenfu-deck-foryou .chenfu-deck-play{background:rgba(255,255,255,.94)}
 .chenfu-home-playlists{display:flex;gap:10px;margin:0 -17px;padding:0 17px 4px;overflow-x:auto;scrollbar-width:none}
 .chenfu-home-playlists::-webkit-scrollbar{display:none}
 .chenfu-home-playlists .chenfu-playlist-card{flex:0 0 132px}

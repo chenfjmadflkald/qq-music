@@ -1,5 +1,5 @@
 // 姓名：chenfu 学号：24001010609 时间：2026-12-07
-import { chenfuApi, chenfuMountChrome, chenfuPlaylistCard, chenfuEscape, chenfuGetUser, chenfuSyncFavoriteIcons, chenfuToast } from './chenfu-api.js';
+import { chenfuApi, chenfuMountChrome, chenfuPlaylistCard, chenfuEscape, chenfuSyncFavoriteIcons, chenfuToast } from './chenfu-api.js';
 
 chenfuMountChrome('home');
 
@@ -10,30 +10,66 @@ function chenfuHomePlays(chenfuValue) {
   return String(chenfuNumber);
 }
 
-function chenfuRenderDeck(chenfuPlaylists) {
-  const chenfuUser = chenfuGetUser();
-  const chenfuFirst = chenfuPlaylists[0];
-  const chenfuSecond = chenfuPlaylists[1];
-  document.querySelector('#chenfu-home-deck').innerHTML = `
-    <article class="chenfu-deck-card chenfu-deck-weather">
-      <div class="chenfu-deck-weather-top"><strong>3°</strong><span>大连晴</span></div>
-      <span class="chenfu-deck-cloud"></span>
-      <div class="chenfu-deck-user"><span>${chenfuEscape(chenfuUser?.nickname || 'chenfu')}</span><em>VIP6</em></div>
-    </article>
-    ${chenfuFirst ? `<a class="chenfu-deck-card chenfu-deck-foryou" href="detail.html?id=${chenfuFirst.id}">
-      <span class="chenfu-deck-kicker">For You</span>
-      <p class="chenfu-deck-title">热门好歌立刻追随</p>
-      <span class="chenfu-deck-cover" style="background-image:url('${chenfuEscape(chenfuFirst.cover)}')"></span>
-      <span class="chenfu-deck-play"><span class="chenfu-icon">play_arrow</span></span>
-      <p class="chenfu-deck-foot">${chenfuEscape(chenfuFirst.title)}</p>
-    </a>` : ''}
-    ${chenfuSecond ? `<a class="chenfu-deck-card chenfu-deck-daily" href="detail.html?id=${chenfuSecond.id}">
-      <span class="chenfu-deck-kicker">Daily 30</span>
-      <p class="chenfu-deck-title">每日30首</p>
-      <span class="chenfu-deck-cover" style="background-image:url('${chenfuEscape(chenfuSecond.cover)}')"></span>
-      <span class="chenfu-deck-play"><span class="chenfu-icon">play_arrow</span></span>
-      <p class="chenfu-deck-foot">${chenfuEscape(chenfuSecond.subtitle || '根据心情每日更新')}</p>
-    </a>` : ''}`;
+const CHENFU_DECK_INTERVAL = 4200;
+let chenfuDeckTimer = null;
+
+function chenfuDeckLink(chenfuPlaylist) {
+  return chenfuPlaylist?.id ? `detail.html?id=${chenfuPlaylist.id}` : 'list.html';
+}
+
+function chenfuDeckFoot(chenfuSong, chenfuFallback = 'QQ音乐 · 为你精选') {
+  if (!chenfuSong?.title) return chenfuFallback;
+  return `${chenfuEscape(chenfuSong.title)}-${chenfuEscape(chenfuSong.artist)}`;
+}
+
+function chenfuDeckNext() {
+  const chenfuDeck = document.querySelector('#chenfu-home-deck');
+  if (!chenfuDeck) return;
+  const chenfuCards = chenfuDeck.querySelectorAll('.chenfu-deck-card');
+  if (chenfuCards.length < 2) return;
+  const chenfuStep = chenfuCards[1].offsetLeft - chenfuCards[0].offsetLeft;
+  const chenfuMax = chenfuDeck.scrollWidth - chenfuDeck.clientWidth;
+  if (chenfuDeck.scrollLeft >= chenfuMax - 6) chenfuDeck.scrollTo({ left: 0, behavior: 'smooth' });
+  else chenfuDeck.scrollBy({ left: chenfuStep, behavior: 'smooth' });
+}
+
+function chenfuStartDeck() {
+  clearInterval(chenfuDeckTimer);
+  chenfuDeckTimer = setInterval(chenfuDeckNext, CHENFU_DECK_INTERVAL);
+  const chenfuDeck = document.querySelector('#chenfu-home-deck');
+  if (!chenfuDeck) return;
+  const chenfuResume = () => {
+    clearInterval(chenfuDeckTimer);
+    chenfuDeckTimer = setInterval(chenfuDeckNext, CHENFU_DECK_INTERVAL);
+  };
+  chenfuDeck.onpointerdown = () => clearInterval(chenfuDeckTimer);
+  chenfuDeck.onpointerup = chenfuResume;
+  chenfuDeck.onpointercancel = chenfuResume;
+}
+
+function chenfuRenderDeck(chenfuPlaylists = [], chenfuSongs = []) {
+  const chenfuDeck = document.querySelector('#chenfu-home-deck');
+  if (!chenfuDeck) return;
+  const chenfuAt = (chenfuIndex) => chenfuPlaylists[chenfuIndex] || chenfuPlaylists[0] || null;
+  const chenfuSongAt = (chenfuIndex) => chenfuSongs[chenfuIndex] || chenfuSongs[0] || null;
+  const chenfuCards = [
+    { tone: 'buddy', title: 'Music Buddy', sub: '音乐搭子', note: '越聊越懂你的听歌搭子', link: 'ai.html', pic: chenfuAt(0)?.cover || 'images/chenfu-cover-07.jpg' },
+    { tone: 'neon', title: 'TOP Fav', sub: '百万收藏', link: chenfuDeckLink(chenfuAt(1)), foot: chenfuDeckFoot(chenfuSongAt(0)) },
+    { tone: 'star', title: 'Star Mix', sub: '歌手漫游', link: chenfuDeckLink(chenfuAt(2)), pic: chenfuAt(2)?.cover || 'images/chenfu-cover-03.jpg', foot: chenfuDeckFoot(chenfuSongAt(1)) },
+    { tone: 'vinyl', title: 'New Songs', sub: '新歌推荐', link: chenfuDeckLink(chenfuAt(3)), foot: chenfuDeckFoot(chenfuSongAt(2)) },
+    { tone: 'daily', title: 'Daily 30', sub: '每日30首', link: chenfuDeckLink(chenfuAt(4)), pic: chenfuAt(4)?.cover || 'images/chenfu-cover-05.jpg', foot: '根据心情每日更新' },
+    { tone: 'foryou', title: 'For You', sub: '私人推荐', link: chenfuDeckLink(chenfuAt(5)), pic: chenfuAt(5)?.cover || 'images/chenfu-cover-09.jpg', foot: '热门好歌立刻追随' }
+  ];
+  chenfuDeck.innerHTML = chenfuCards.map((chenfuCard) => `<a class="chenfu-deck-card chenfu-deck-${chenfuCard.tone}" href="${chenfuCard.link}">
+    ${chenfuCard.pic ? `<img class="chenfu-deck-pic" src="${chenfuEscape(chenfuCard.pic)}" alt="${chenfuEscape(chenfuCard.title)}">` : ''}
+    <span class="chenfu-deck-head"><strong>${chenfuCard.title}</strong><em>${chenfuCard.sub}</em></span>
+    ${chenfuCard.tone === 'neon' ? '<span class="chenfu-deck-neon-mid"><em>10000000</em><i>Million Favorites</i></span>' : ''}
+    ${chenfuCard.tone === 'vinyl' ? '<span class="chenfu-deck-disc"></span>' : ''}
+    ${chenfuCard.note ? `<p class="chenfu-deck-note">${chenfuEscape(chenfuCard.note)}</p>` : ''}
+    ${chenfuCard.foot ? `<p class="chenfu-deck-foot">${chenfuCard.foot}</p>` : ''}
+    ${chenfuCard.tone === 'buddy' ? '' : '<span class="chenfu-deck-play"><span class="chenfu-icon">play_arrow</span></span>'}
+  </a>`).join('');
+  chenfuStartDeck();
 }
 
 function chenfuRenderPlaylists(chenfuPlaylists) {
@@ -67,7 +103,7 @@ async function chenfuRefreshListen() {
 async function chenfuLoadHome() {
   try {
     const chenfuData = await chenfuApi('/api/home');
-    chenfuRenderDeck(chenfuData.playlists);
+    chenfuRenderDeck(chenfuData.playlists, chenfuData.songs);
     chenfuRenderPlaylists(chenfuData.playlists.slice(0, 6));
     chenfuRenderListen(chenfuData.songs.slice(0, 3));
     document.querySelector('#chenfu-latest-songs').innerHTML = chenfuData.latest.map((chenfuSong) => `<a class="chenfu-new-card" href="player.html?id=${chenfuSong.id}"><div class="chenfu-cover-wrap"><img class="chenfu-cover" src="${chenfuEscape(chenfuSong.cover)}" alt="${chenfuEscape(chenfuSong.title)}"><span class="chenfu-cover-play"><span class="chenfu-icon">play_arrow</span></span></div><h3 class="chenfu-card-title">${chenfuEscape(chenfuSong.title)}</h3><p class="chenfu-card-subtitle">${chenfuEscape(chenfuSong.artist)}</p></a>`).join('');
