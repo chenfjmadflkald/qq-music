@@ -2,7 +2,7 @@
 
 // GitHub Pages 静态演示数据：由本地 MySQL 自动导出，不包含密码或密码哈希。
 
-export const CHENFU_DEMO_VERSION = "2026-12-17T05:39:49.578Z";
+export const CHENFU_DEMO_VERSION = "2026-12-19T03:48:06.090Z";
 
 export const CHENFU_DEMO_SONGS = [
   {
@@ -16,7 +16,7 @@ export const CHENFU_DEMO_SONGS = [
     "duration": 269,
     "description": "熟悉的吉他前奏响起，青春里的风与阳光也一起回来了。周杰伦用细腻的旋律记录那些没有说出口的心事。",
     "lyrics": "故事的小黄花\n从出生那年就飘着\n童年的荡秋千\n随记忆一直晃到现在\n\n吹着前奏望着天空\n我想起花瓣试着掉落\n为你翘课的那一天\n花落的那一天\n教室的那一间\n我怎么看不见",
-    "plays": 12863407,
+    "plays": 12863411,
     "release_date": "2003-07-31",
     "status": 1,
     "created_at": "2026-12-07 13:48:05"
@@ -356,6 +356,22 @@ export const CHENFU_DEMO_SONGS = [
     "release_date": null,
     "status": 1,
     "created_at": "2026-12-17 13:39:49"
+  },
+  {
+    "id": 29,
+    "title": "11111",
+    "artist": "11111",
+    "album": "",
+    "cover": "images/chenfu-cover-01.jpg",
+    "audio_url": "assets/chenfu-preview.mp3",
+    "genre": "流行",
+    "duration": 210,
+    "description": null,
+    "lyrics": null,
+    "plays": 0,
+    "release_date": null,
+    "status": 1,
+    "created_at": "2026-12-19 11:48:06"
   }
 ];
 
@@ -687,6 +703,11 @@ export const CHENFU_DEMO_FAVORITES = [
     "created_at": "2026-12-17 13:39:12"
   },
   {
+    "user_id": 1,
+    "song_id": 20,
+    "created_at": "2026-12-17 14:19:18"
+  },
+  {
     "user_id": 2,
     "song_id": 7,
     "created_at": "2026-12-07 13:48:05"
@@ -866,5 +887,281 @@ export const CHENFU_DEMO_HISTORY = [
     "user_id": 1,
     "song_id": 1,
     "played_at": "2026-12-17 13:39:14"
+  },
+  {
+    "id": 29,
+    "user_id": 1,
+    "song_id": 20,
+    "played_at": "2026-12-17 14:13:23"
+  },
+  {
+    "id": 30,
+    "user_id": 1,
+    "song_id": 16,
+    "played_at": "2026-12-17 14:13:41"
+  },
+  {
+    "id": 31,
+    "user_id": 1,
+    "song_id": 16,
+    "played_at": "2026-12-17 14:15:18"
+  },
+  {
+    "id": 32,
+    "user_id": 1,
+    "song_id": 16,
+    "played_at": "2026-12-17 14:16:57"
+  },
+  {
+    "id": 33,
+    "user_id": 1,
+    "song_id": 20,
+    "played_at": "2026-12-17 14:17:10"
+  },
+  {
+    "id": 34,
+    "user_id": 1,
+    "song_id": 20,
+    "played_at": "2026-12-17 14:17:29"
+  },
+  {
+    "id": 35,
+    "user_id": 1,
+    "song_id": 20,
+    "played_at": "2026-12-17 14:18:31"
+  },
+  {
+    "id": 36,
+    "user_id": 1,
+    "song_id": 11,
+    "played_at": "2026-12-17 14:18:32"
+  },
+  {
+    "id": 37,
+    "user_id": 1,
+    "song_id": 4,
+    "played_at": "2026-12-17 14:18:32"
+  },
+  {
+    "id": 38,
+    "user_id": 1,
+    "song_id": 7,
+    "played_at": "2026-12-17 14:18:34"
+  },
+  {
+    "id": 39,
+    "user_id": 1,
+    "song_id": 20,
+    "played_at": "2026-12-17 14:18:35"
+  },
+  {
+    "id": 40,
+    "user_id": 1,
+    "song_id": 11,
+    "played_at": "2026-12-17 14:18:39"
+  },
+  {
+    "id": 41,
+    "user_id": 1,
+    "song_id": 11,
+    "played_at": "2026-12-17 14:18:48"
+  },
+  {
+    "id": 42,
+    "user_id": 1,
+    "song_id": 20,
+    "played_at": "2026-12-17 14:18:59"
+  },
+  {
+    "id": 43,
+    "user_id": 1,
+    "song_id": 11,
+    "played_at": "2026-12-17 14:19:22"
+  },
+  {
+    "id": 44,
+    "user_id": 1,
+    "song_id": 20,
+    "played_at": "2026-12-17 14:19:23"
+  },
+  {
+    "id": 45,
+    "user_id": 1,
+    "song_id": 20,
+    "played_at": "2026-12-17 14:20:08"
+  },
+  {
+    "id": 46,
+    "user_id": 1,
+    "song_id": 11,
+    "played_at": "2026-12-17 14:20:11"
+  },
+  {
+    "id": 47,
+    "user_id": 1,
+    "song_id": 20,
+    "played_at": "2026-12-17 14:20:14"
+  },
+  {
+    "id": 48,
+    "user_id": 1,
+    "song_id": 11,
+    "played_at": "2026-12-17 14:20:17"
+  },
+  {
+    "id": 49,
+    "user_id": 1,
+    "song_id": 4,
+    "played_at": "2026-12-17 14:20:18"
+  },
+  {
+    "id": 50,
+    "user_id": 1,
+    "song_id": 7,
+    "played_at": "2026-12-17 14:20:18"
+  },
+  {
+    "id": 51,
+    "user_id": 1,
+    "song_id": 13,
+    "played_at": "2026-12-17 14:20:24"
+  },
+  {
+    "id": 52,
+    "user_id": 1,
+    "song_id": 13,
+    "played_at": "2026-12-17 14:20:25"
+  },
+  {
+    "id": 53,
+    "user_id": 1,
+    "song_id": 20,
+    "played_at": "2026-12-17 14:20:32"
+  },
+  {
+    "id": 54,
+    "user_id": 1,
+    "song_id": 3,
+    "played_at": "2026-12-17 14:22:03"
+  },
+  {
+    "id": 55,
+    "user_id": 1,
+    "song_id": 20,
+    "played_at": "2026-12-17 14:24:29"
+  },
+  {
+    "id": 56,
+    "user_id": 1,
+    "song_id": 11,
+    "played_at": "2026-12-17 14:33:13"
+  },
+  {
+    "id": 57,
+    "user_id": 1,
+    "song_id": 20,
+    "played_at": "2026-12-17 14:33:14"
+  },
+  {
+    "id": 58,
+    "user_id": 1,
+    "song_id": 11,
+    "played_at": "2026-12-17 14:33:17"
+  },
+  {
+    "id": 59,
+    "user_id": 1,
+    "song_id": 20,
+    "played_at": "2026-12-17 20:49:24"
+  },
+  {
+    "id": 60,
+    "user_id": 1,
+    "song_id": 11,
+    "played_at": "2026-12-17 20:49:25"
+  },
+  {
+    "id": 61,
+    "user_id": 1,
+    "song_id": 4,
+    "played_at": "2026-12-17 20:49:25"
+  },
+  {
+    "id": 62,
+    "user_id": 1,
+    "song_id": 7,
+    "played_at": "2026-12-17 20:49:25"
+  },
+  {
+    "id": 63,
+    "user_id": 1,
+    "song_id": 20,
+    "played_at": "2026-12-17 20:49:26"
+  },
+  {
+    "id": 64,
+    "user_id": 1,
+    "song_id": 1,
+    "played_at": "2026-12-17 20:49:33"
+  },
+  {
+    "id": 65,
+    "user_id": 1,
+    "song_id": 20,
+    "played_at": "2026-12-18 15:41:29"
+  },
+  {
+    "id": 66,
+    "user_id": 1,
+    "song_id": 20,
+    "played_at": "2026-12-18 15:41:33"
+  },
+  {
+    "id": 67,
+    "user_id": 1,
+    "song_id": 20,
+    "played_at": "2026-12-18 15:41:44"
+  },
+  {
+    "id": 68,
+    "user_id": 1,
+    "song_id": 26,
+    "played_at": "2026-12-18 15:41:45"
+  },
+  {
+    "id": 69,
+    "user_id": 1,
+    "song_id": 20,
+    "played_at": "2026-12-18 15:44:02"
+  },
+  {
+    "id": 70,
+    "user_id": 1,
+    "song_id": 11,
+    "played_at": "2026-12-18 15:44:30"
+  },
+  {
+    "id": 71,
+    "user_id": 1,
+    "song_id": 20,
+    "played_at": "2026-12-19 11:39:08"
+  },
+  {
+    "id": 72,
+    "user_id": 1,
+    "song_id": 20,
+    "played_at": "2026-12-19 11:39:22"
+  },
+  {
+    "id": 73,
+    "user_id": 1,
+    "song_id": 20,
+    "played_at": "2026-12-19 11:47:40"
+  },
+  {
+    "id": 74,
+    "user_id": 1,
+    "song_id": 1,
+    "played_at": "2026-12-19 11:47:46"
   }
 ];
